@@ -1530,11 +1530,7 @@ void loop()
       case CMD_set_local:
       {
         bool Local = (INData[counter++] != 0);
-        // if LOCAL, disable the buttons on these screens
-
-        if (Local) Info_Add("GUI. Enable local. Buttons enabled.");
-        else       Info_Add("GUI. Disable local. Buttons disabled.");
-
+        // if LOCAL, enable the buttons on these screens if not disable the buttons
         Screen1SetLocal(Local);
         ScreenPDOSetLocal(Local);
         ScreenSettings_SetLocal(Local);

@@ -520,17 +520,6 @@ bool process_command(void const *data, void *result)
 
   switch (cCmd)
   {
-    case CMD_set_local:
-    {
-      bool Local = (databuffer[dataindexer++] != 0);
-      // if LOCAL, disable the buttons on these screens
-
-      if (Local) Info_Add("Comms. Enable local. Buttons enabled.");
-      else       Info_Add("Comms. Disable local. Buttons disabled.");
-
-      break;
-    }
-
     case CMD_set_code:
     {
       strcpy(CurrentSettings->code,reinterpret_cast<const char*>(&databuffer[dataindexer]));

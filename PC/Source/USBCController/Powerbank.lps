@@ -21,8 +21,9 @@
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
         <UsageCount Value="200"/>
-        <TopLine Value="1240"/>
-        <CursorPos X="9" Y="1243"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="140"/>
+        <CursorPos Y="154"/>
       </Unit>
       <Unit>
         <Filename Value="pddevice.pas"/>
@@ -3684,7 +3685,6 @@
         <Filename Value="usbrotopd.pas"/>
         <Loaded Value="True"/>
         <UsageCount Value="73"/>
-        <IsVisibleTab Value="True"/>
         <EditorIndex Value="3"/>
         <TopLine Value="38"/>
         <CursorPos Y="43"/>
@@ -4157,11 +4157,7 @@
     <Debugger>
       <Backend Value="{162CE507-2F2C-4990-A8FE-4E98280B79D4}"/>
     </Debugger>
-    <JumpHistory HistoryIndex="27">
-      <Position>
-        <Filename Value="main.pas"/>
-        <Caret Line="1483" Column="16" TopLine="1469"/>
-      </Position>
+    <JumpHistory HistoryIndex="29">
       <Position>
         <Filename Value="main.pas"/>
         <Caret Line="2037" Column="14" TopLine="2024"/>
@@ -4266,6 +4262,18 @@
       <Position>
         <Filename Value="usbrotopd.pas"/>
         <Caret Line="721" Column="27" TopLine="714"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1243" Column="9" TopLine="1240"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1240" TopLine="1239"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1239" TopLine="1238"/>
       </Position>
     </JumpHistory>
     <RunParams>
