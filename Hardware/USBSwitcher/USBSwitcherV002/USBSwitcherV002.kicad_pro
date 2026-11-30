@@ -512,7 +512,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.4,
         "via_diameter": 1.0,
-        "via_drill": 0.8
+        "via_drill": 0.6
       }
     ],
     "meta": {
@@ -560,6 +560,10 @@
       {
         "netclass": "VBUS_HighCurrent",
         "pattern": "/GND_B*"
+      },
+      {
+        "netclass": "VBUS_HighCurrent",
+        "pattern": "/GND_MID_2A"
       }
     ]
   },
