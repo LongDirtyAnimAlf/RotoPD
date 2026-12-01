@@ -484,7 +484,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -501,13 +501,13 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.2,
+        "clearance": 0.15,
         "name": "LowCurrent",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.6,
-        "via_diameter": 1.2,
+        "track_width": 0.5,
+        "via_diameter": 1.0,
         "via_drill": 0.6
       },
       {
@@ -578,6 +578,14 @@
       {
         "netclass": "LowCurrent",
         "pattern": "/+5V_CTRL"
+      },
+      {
+        "netclass": "LowCurrent",
+        "pattern": "/GND_CTRL"
+      },
+      {
+        "netclass": "LowCurrent",
+        "pattern": "/+3V3_CTRL"
       }
     ]
   },
