@@ -8,7 +8,7 @@
 		(title "48V 5A USB-C PD EPR 2-Input (SRC/SNK) x 2-Output (A/B) Crossbar, I2C Controlled")
 		(date "2026-11-27")
 		(rev "3.0")
-		(comment 1 "Based on USBSwitcherV001 (rev 2.1): full 2-pole isolated switching per path")
+		(comment 1 "Based on USBSwitcherV004 (rev 2.1): full 2-pole isolated switching per path")
 		(comment 2 "I2C -> PCA9554 -> hardware interlock -> LED sink drivers; all switches open at power-up")
 	)
 	(lib_symbols
@@ -5794,6 +5794,322 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x08"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x08"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x08_1_1"
+				(rectangle
+					(start -1.27 8.89)
+					(end 1.27 -11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom:74LVC08"
 			(pin_names
 				(offset 1.016)
@@ -8651,6 +8967,89 @@
 								(size 1.27 1.27)
 							)
 						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim yes)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 			)
@@ -14092,6 +14491,10 @@
 		(uuid "f51a3d43-7f94-47a9-a77d-81dfc33a088a")
 	)
 	(no_connect
+		(at 302.26 350.52)
+		(uuid "1e0e159f-f49f-4744-b57f-eea661b8ecce")
+	)
+	(no_connect
 		(at 49.53 248.92)
 		(uuid "1fadf577-0ef6-476f-81f2-0146de544d0d")
 	)
@@ -14104,8 +14507,16 @@
 		(uuid "2f558f31-1cac-465e-b703-5d5f1a1b8ce3")
 	)
 	(no_connect
+		(at 302.26 363.22)
+		(uuid "6bb06287-6bec-41c8-a30e-548bac80033f")
+	)
+	(no_connect
 		(at 472.7 120.54)
 		(uuid "74f1080b-231c-4192-9f62-d582b18a370c")
+	)
+	(no_connect
+		(at 302.26 388.62)
+		(uuid "776cad39-9540-4de1-a106-2908fc9b17cd")
 	)
 	(no_connect
 		(at 326.39 154.94)
@@ -14138,6 +14549,10 @@
 	(no_connect
 		(at 472.7 128.16)
 		(uuid "db90bb6e-4baf-4e89-85f8-b2344b55437c")
+	)
+	(no_connect
+		(at 302.26 375.92)
+		(uuid "ee4cce43-8e16-43d8-b461-eb4882fe8315")
 	)
 	(no_connect
 		(at 326.39 69.85)
@@ -14389,6 +14804,16 @@
 	)
 	(wire
 		(pts
+			(xy 375.92 66.04) (xy 378.46 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bf3239e-3d0b-44d0-a0b7-d35b2a65550a")
+	)
+	(wire
+		(pts
 			(xy 243.84 170.18) (xy 251.46 170.18)
 		)
 		(stroke
@@ -14539,7 +14964,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.08 56.73) (xy 399.62 56.73)
+			(xy 407.67 57.15) (xy 410.21 57.15)
 		)
 		(stroke
 			(width 0)
@@ -15109,7 +15534,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.08 61.81) (xy 399.62 61.81)
+			(xy 407.67 62.23) (xy 410.21 62.23)
 		)
 		(stroke
 			(width 0)
@@ -15859,6 +16284,16 @@
 	)
 	(wire
 		(pts
+			(xy 375.92 63.5) (xy 378.46 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f03049-8e83-4eb8-a6a4-126f5d82e924")
+	)
+	(wire
+		(pts
 			(xy 246.3546 290.83) (xy 253.9746 290.83)
 		)
 		(stroke
@@ -15886,6 +16321,16 @@
 			(type default)
 		)
 		(uuid "67b35bd8-3a2c-454b-904d-534146f78812")
+	)
+	(wire
+		(pts
+			(xy 375.92 50.8) (xy 378.46 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67fb558b-2959-4593-856d-890ad5d478aa")
 	)
 	(wire
 		(pts
@@ -16216,6 +16661,16 @@
 			(type default)
 		)
 		(uuid "81d56f7c-d755-43ed-8c98-97db18177262")
+	)
+	(wire
+		(pts
+			(xy 375.92 53.34) (xy 378.46 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ef010d-fe16-4275-9613-82926d9a0a20")
 	)
 	(wire
 		(pts
@@ -16729,6 +17184,16 @@
 	)
 	(wire
 		(pts
+			(xy 375.92 60.96) (xy 378.46 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a220f716-c593-4906-b16f-633e74141d28")
+	)
+	(wire
+		(pts
 			(xy 113.03 364.49) (xy 116.8654 364.49)
 		)
 		(stroke
@@ -16746,6 +17211,16 @@
 			(type default)
 		)
 		(uuid "a2d9b0fe-5bcc-41cf-95d5-3851d3532855")
+	)
+	(wire
+		(pts
+			(xy 375.92 58.42) (xy 378.46 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a43d4f0b-fe48-4687-b7b4-cc13d77da2fc")
 	)
 	(wire
 		(pts
@@ -16936,6 +17411,16 @@
 			(type default)
 		)
 		(uuid "affdb6d7-afcc-4525-8566-c0c7e9c1da21")
+	)
+	(wire
+		(pts
+			(xy 375.92 68.58) (xy 378.46 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0cc2104-b3bd-4fb9-ba8b-4f9f0200b26c")
 	)
 	(wire
 		(pts
@@ -17259,7 +17744,7 @@
 	)
 	(wire
 		(pts
-			(xy 397.08 54.19) (xy 399.62 54.19)
+			(xy 407.67 54.61) (xy 410.21 54.61)
 		)
 		(stroke
 			(width 0)
@@ -17859,13 +18344,23 @@
 	)
 	(wire
 		(pts
-			(xy 397.08 59.27) (xy 399.62 59.27)
+			(xy 407.67 59.69) (xy 410.21 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ec89eb1e-8b83-468d-9686-a3b37e571e74")
+	)
+	(wire
+		(pts
+			(xy 375.92 55.88) (xy 378.46 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed6723e3-de2e-4621-a393-29cbc69e2a6b")
 	)
 	(wire
 		(pts
@@ -18518,7 +19013,7 @@
 		(uuid "2aafc215-cf3a-4e29-81e8-d93e5999edb1")
 	)
 	(label "GND_CTRL"
-		(at 399.62 61.81 0)
+		(at 410.21 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18957,6 +19452,16 @@
 		)
 		(uuid "5457ab91-c52d-4338-80d1-1ad4c0c5131a")
 	)
+	(label "SWAP"
+		(at 378.46 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "557d2e3a-7a99-4d22-807c-b1d1e4a56960")
+	)
 	(label "+3V3_CTRL"
 		(at 485.65 58 180)
 		(effects
@@ -19027,6 +19532,16 @@
 		)
 		(uuid "5a32a3d8-14cf-4db7-bc77-632f9b0cb3eb")
 	)
+	(label "IN1_MAIN_EN"
+		(at 378.46 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a4f00c4-1e99-44b6-85a1-c6ed212bac94")
+	)
 	(label "DP_A"
 		(at 318.77 59.69 0)
 		(effects
@@ -19038,7 +19553,7 @@
 		(uuid "5c24034b-d7b3-4d14-9035-0526abe3fd6f")
 	)
 	(label "+5V_CTRL"
-		(at 399.62 54.19 0)
+		(at 410.21 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19317,6 +19832,16 @@
 		)
 		(uuid "6bae8fe7-b3ef-45c0-8691-dd68eb45bac7")
 	)
+	(label "+3V3_CTRL"
+		(at 378.46 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bc267e6-ba8c-4656-8134-3f219264e27b")
+	)
 	(label "SINK_1A_MAIN"
 		(at 100.33 130.81 0)
 		(effects
@@ -19446,6 +19971,16 @@
 			(justify left bottom)
 		)
 		(uuid "7b23c442-2a06-4111-b468-65d1b65705cf")
+	)
+	(label "IN2_CC_EN"
+		(at 378.46 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b8bf45d-dcad-40ea-a7bf-381767e7400a")
 	)
 	(label "DP_IN2"
 		(at 245.11 303.53 0)
@@ -19687,6 +20222,16 @@
 		)
 		(uuid "8caa23fd-c604-45f1-95e8-025d05973f6a")
 	)
+	(label "GND_CTRL"
+		(at 378.46 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8dfe9710-67f3-417f-8600-2b9516081261")
+	)
 	(label "SINK_1B_MAIN"
 		(at 409.62 311.46 0)
 		(effects
@@ -19736,6 +20281,16 @@
 			(justify right bottom)
 		)
 		(uuid "9142cb08-62c1-447c-835d-b00cfe95761e")
+	)
+	(label "IN2_MAIN_EN"
+		(at 378.46 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91c9f340-3ab5-449d-9891-eed4f73bde50")
 	)
 	(label "GND_CTRL"
 		(at 388.35 120.46 0)
@@ -19818,7 +20373,7 @@
 		(uuid "984ac6a8-25b2-494d-a76c-ea8e0a33cd32")
 	)
 	(label "I2C_SCL"
-		(at 399.62 59.27 0)
+		(at 410.21 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20227,6 +20782,16 @@
 		)
 		(uuid "c2199340-9540-4c55-91a0-a11584d14199")
 	)
+	(label "+5V_CTRL"
+		(at 378.46 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c234ab4f-76e5-4772-9703-2dc483cbb5a2")
+	)
 	(label "GND_GATE_1B"
 		(at 248.92 111.76 0)
 		(effects
@@ -20628,7 +21193,7 @@
 		(uuid "ed11061b-7f0d-465a-a572-0e240f6a40b4")
 	)
 	(label "I2C_SDA"
-		(at 399.62 56.73 0)
+		(at 410.21 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20656,6 +21221,16 @@
 			(justify left bottom)
 		)
 		(uuid "ef893bd5-63ee-49fb-9d19-278125b85fc1")
+	)
+	(label "IN1_CC_EN"
+		(at 378.46 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f206503d-3c12-47cb-8601-57ba49785cd9")
 	)
 	(label "CC2_IN1"
 		(at 245.11 185.42 0)
@@ -21118,6 +21693,70 @@
 			(project ""
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 302.26 363.22 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0ac9d711-3553-49b4-8a9d-0b3cba9f7543")
+		(property "Reference" "H2"
+			(at 304.8 361.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 304.8 364.4899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
+			(at 302.26 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 302.26 363.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "USBSwitcherV004"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -21765,6 +22404,93 @@
 			(project ""
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x08")
+		(at 370.84 58.42 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "267fe1c4-5a1b-4e8a-bc52-5846f04b5d1f")
+		(property "Reference" "J6"
+			(at 370.84 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x08"
+			(at 370.84 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+			(at 370.84 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 370.84 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 370.84 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "43ebe237-d253-4718-be7a-91100ea8f9ed")
+		)
+		(pin "3"
+			(uuid "cc7ed4af-7881-4ac0-b8f5-511d539f9582")
+		)
+		(pin "6"
+			(uuid "ca815ecf-3b51-45d5-95a7-4bdd395f7565")
+		)
+		(pin "2"
+			(uuid "eb1fefdd-1501-41f4-88ed-fc972fad1590")
+		)
+		(pin "8"
+			(uuid "62cded95-c451-416d-80e6-64a1705e57f4")
+		)
+		(pin "5"
+			(uuid "c4f34c6e-6001-46c5-bca9-3245c2c6d42a")
+		)
+		(pin "1"
+			(uuid "668f84e4-196c-4b4c-abde-f1af1f447b49")
+		)
+		(pin "7"
+			(uuid "f057cd4e-3ec4-4124-8139-8dfb93892eab")
+		)
+		(instances
+			(project "USBSwitcherV004"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -23640,7 +24366,7 @@
 	)
 	(symbol
 		(lib_id "Custom:CONN_I2C_01x04")
-		(at 392 58 0)
+		(at 402.59 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23648,7 +24374,7 @@
 		(dnp no)
 		(uuid "5164a0f4-5b12-4feb-8641-cca0f49394db")
 		(property "Reference" "J4"
-			(at 392 49.11 0)
+			(at 402.59 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23656,7 +24382,7 @@
 			)
 		)
 		(property "Value" "I2C_CTRL"
-			(at 392 66.89 0)
+			(at 402.59 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23664,7 +24390,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 392 58 0)
+			(at 402.59 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23673,7 +24399,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 392 58 0)
+			(at 402.59 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23682,7 +24408,7 @@
 			)
 		)
 		(property "Description" "I2C control input: 5V LED supply, SDA, SCL, GND"
-			(at 392 58 0)
+			(at 402.59 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25110,6 +25836,70 @@
 			(project ""
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "TR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 302.26 375.92 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d6232f2-0fa6-4175-b983-3a84284e8331")
+		(property "Reference" "H3"
+			(at 304.8 374.6499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 304.8 377.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
+			(at 302.26 375.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 375.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 302.26 375.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "USBSwitcherV004"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -28471,6 +29261,70 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 302.26 388.62 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0db1447-2c94-4735-8d7e-1b448574afc4")
+		(property "Reference" "H4"
+			(at 304.8 387.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 304.8 389.8899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
+			(at 302.26 388.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 388.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 302.26 388.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "USBSwitcherV004"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 109.22 344.17 90)
 		(unit 1)
@@ -28790,6 +29644,70 @@
 			(project ""
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "MOSFET16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 302.26 350.52 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed168e76-aaae-4803-8920-0a2afc65957b")
+		(property "Reference" "H1"
+			(at 304.8 349.2499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 304.8 351.7899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_DIN965_Pad_TopBottom"
+			(at 302.26 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 302.26 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 302.26 350.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "USBSwitcherV004"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "H1")
 					(unit 1)
 				)
 			)
