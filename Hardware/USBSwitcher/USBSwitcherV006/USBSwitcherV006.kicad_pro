@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.65,
-          "height": 0.65,
-          "width": 0.65
+          "drill": 2.7,
+          "height": 3.1,
+          "width": 3.1
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,

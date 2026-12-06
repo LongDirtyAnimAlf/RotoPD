@@ -128,7 +128,7 @@
       "otherItems": true,
       "pins": true,
       "ruleAreas": true,
-      "symbols": true,
+      "symbols": false,
       "text": true,
       "wires": true
     }
