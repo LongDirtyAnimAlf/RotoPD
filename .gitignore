@@ -63,4 +63,6 @@ Temporary Items
 backup/
 bin/
 lib/
-lib*/
+# lib*/
+USBSwitcher*-backups/
+# !USBSwitcher*/Libraries
