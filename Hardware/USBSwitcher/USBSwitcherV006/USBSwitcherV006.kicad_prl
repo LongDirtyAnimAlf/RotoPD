@@ -92,12 +92,12 @@
     "col_widths": [
       162,
       147,
+      98,
+      79,
       91,
-      67,
+      99,
       91,
-      91,
-      91,
-      71,
+      83,
       91,
       401
     ],
@@ -121,16 +121,16 @@
   "schematic": {
     "hierarchy_collapsed": [],
     "selection_filter": {
-      "graphics": true,
-      "images": true,
-      "labels": true,
+      "graphics": false,
+      "images": false,
+      "labels": false,
       "lockedItems": false,
-      "otherItems": true,
-      "pins": true,
-      "ruleAreas": true,
-      "symbols": false,
-      "text": true,
-      "wires": true
+      "otherItems": false,
+      "pins": false,
+      "ruleAreas": false,
+      "symbols": true,
+      "text": false,
+      "wires": false
     }
   }
 }
