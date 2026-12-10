@@ -18678,6 +18678,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07100KL"
+			(at 519.43 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4796ec66-7415-4aea-ac64-a550b70c5b7f")
 		)
@@ -18748,6 +18759,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 215.9 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 364.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18828,6 +18850,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -18923,6 +18967,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 303.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9563e58-91ea-4ff5-9818-6aa00f9fe9f5")
 		)
@@ -18992,6 +19047,17 @@
 			)
 		)
 		(property "Description" "Capacitor"
+			(at 359.41 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
 			(at 359.41 386.08 0)
 			(hide yes)
 			(show_name no)
@@ -19073,6 +19139,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.3546 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.3546 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.3546 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -19173,6 +19261,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 118.11 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 118.11 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "8e39b96b-a4b3-4aa2-a1de-e4c41b18febd")
 		)
@@ -19254,6 +19364,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 121.8946 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 121.8946 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
 			(at 121.8946 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -19428,6 +19560,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-0710KL"
+			(at 537 50 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c57677d-d7a4-4db4-ad43-dad4f630eb66")
 		)
@@ -19498,6 +19641,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 215.9 344.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 344.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19578,6 +19732,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.38 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.38 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -19673,6 +19849,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 497 330 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 497 330 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e87e2c13-2ad2-4e9a-89b1-9baae1452447")
 		)
@@ -19756,6 +19954,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 139.7 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01cd11f0-7a6b-485b-b580-e83d2b04f633")
 		)
@@ -19826,6 +20035,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 109.22 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20013,6 +20233,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "74LVC1G04QW5-7"
+			(at 397 215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "621-74LVC1G04QW5-7"
+			(at 397 215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fa0d36f4-30ff-463c-907b-d7faf73439e4")
 		)
@@ -20102,6 +20344,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 139.7 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e7a5561-1748-4744-9682-d17b95cec770")
 		)
@@ -20177,6 +20430,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 259.0546 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 259.0546 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 259.0546 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -20276,6 +20551,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 245.0846 219.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5618c8e-aa82-48dd-a391-8d221c8793eb")
 		)
@@ -20297,7 +20583,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -20514,6 +20800,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 246.3546 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de165a5c-db19-4dce-ad76-c2c277291b74")
 		)
@@ -20583,6 +20880,17 @@
 			)
 		)
 		(property "Description" "Capacitor"
+			(at 537 251 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
 			(at 537 251 0)
 			(hide yes)
 			(show_name no)
@@ -20672,6 +20980,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 214.6554 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5bb7febf-f5f1-4db6-85ec-7c81a0b3768d")
 		)
@@ -20743,6 +21062,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 139.7 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 139.7 266.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20824,6 +21154,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 227.33 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 227.33 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
 			(at 227.33 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -20924,6 +21276,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 223.4946 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 223.4946 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "1aa6b222-2056-4c38-b571-7851a9f5020a")
 		)
@@ -21012,6 +21386,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-0710KL"
+			(at 537 58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fc6dea92-6732-4849-85eb-d4f514671694")
 		)
@@ -21082,6 +21467,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 107.9754 280.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 107.9754 280.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21175,6 +21571,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 116.84 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 116.84 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "c3da178e-e425-40b9-8f76-6c6a20fc78ae")
 		)
@@ -21205,7 +21623,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -21347,6 +21765,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
+			(at 226.0346 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "98adeb53-5ca7-459b-ba65-f77eb0cbb5fb")
 		)
@@ -21432,6 +21872,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-0710KL"
+			(at 364.49 386.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "defdef7a-5b99-44f5-96fb-fbfbc029b6c4")
 		)
@@ -21502,6 +21953,28 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 341.63 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "126-221-160041-M3G"
+			(at 341.63 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "656-DX07S016JA2R1500"
 			(at 341.63 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -21638,6 +22111,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.3546 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
+			(at 119.3546 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0590ad47-380a-4c73-9d84-0a7e7e696ca6")
 		)
@@ -21715,6 +22210,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -21810,6 +22327,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b6471c9f-18b7-45c7-a6a7-5c60ed400f1e")
 		)
@@ -21885,6 +22413,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 259.0546 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 259.0546 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 259.0546 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -21983,6 +22533,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 323.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "918b208d-b55e-40c4-a26d-d668e9db5708")
 		)
@@ -22063,6 +22624,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 245.0846 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "03050b4c-6a37-45b7-b2ab-37dae1e1fcbb")
 		)
@@ -22134,6 +22706,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.3546 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.3546 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.3546 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -22280,8 +22874,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "INA236BIDDFR"
-			(at 347.98 1168.3 0)
+		(property "Manufacturer Part Number or Seeed SKU" "INA236BIDDFR"
+			(at 323.85 373.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22289,7 +22883,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(pin "5"
@@ -22395,6 +22988,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 152.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "2eb87a73-0d15-4501-a5c9-ffa8951e3688")
 		)
@@ -22478,6 +23093,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 224.7646 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 224.7646 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 224.7646 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -22661,6 +23298,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-0710KL"
+			(at 368.3 386.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "48992352-d3f3-47d3-928e-e2635f9ff1e9")
 		)
@@ -22731,6 +23379,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 215.9 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 143.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22815,6 +23474,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 260.3246 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 260.3246 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 260.3246 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -22913,6 +23594,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3a49cb61-1f21-4268-975a-54da8a213e9f")
 		)
@@ -22934,7 +23626,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23071,6 +23763,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 497 298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 497 298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9afed9a-7629-4d11-9e03-3435dc3b8598")
 		)
@@ -23144,6 +23858,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 109.22 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23232,6 +23957,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 303.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b75f11a7-31b5-4f5b-b008-7c71fc56de0b")
 		)
@@ -23306,6 +24042,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 118.11 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 118.11 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 118.11 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -23407,6 +24165,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 227.3046 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
+			(at 227.3046 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db67f47c-6a5e-41d0-b194-fd5c0c39414b")
 		)
@@ -23482,6 +24262,28 @@
 			)
 		)
 		(property "Description" "Quad AND: MAIN enables gated by SWAP / nSWAP"
+			(at 457 223 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "74LVC08AS14-13"
+			(at 457 223 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "621-74LVC08AS14-13"
 			(at 457 223 0)
 			(hide yes)
 			(show_name no)
@@ -23786,6 +24588,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 119.3546 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
+			(at 119.3546 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1f9b5622-adec-4d62-9202-032883716755")
 		)
@@ -23867,6 +24691,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 152.4 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 152.4 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 152.4 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -23965,6 +24811,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 402 314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 402 314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "332f6786-6745-484a-8b52-175eeb1e0a0d")
 		)
@@ -24047,6 +24915,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d0748ae-de66-4564-9dce-083ee75dc260")
 		)
@@ -24118,6 +24997,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -24213,6 +25114,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07100KL"
+			(at 519.43 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "210d54ef-600a-42e4-8b83-299214ac8eee")
 		)
@@ -24283,6 +25195,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 109.22 364.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 364.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24363,6 +25286,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 361.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 361.95 0)
 			(hide yes)
 			(show_name no)
@@ -24460,6 +25405,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 119.3546 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
+			(at 119.3546 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57c447d4-e268-4867-a62d-36234270f60a")
 		)
@@ -24487,7 +25454,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -24627,6 +25594,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 226.0346 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
+			(at 226.0346 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "40cf2fea-bd17-4bfd-9814-d9c77943358e")
 		)
@@ -24707,6 +25696,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 116.84 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 116.84 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -24805,6 +25816,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
+			(at 318.77 386.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f0699a1-7fbc-42a5-8697-0f2e7e897593")
 		)
@@ -24885,6 +25907,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f669dbc2-9a34-46fe-a3cd-5e1353c44334")
 		)
@@ -24906,7 +25939,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -25043,6 +26076,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
+			(at 457 251 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41016b85-795a-4ffd-beef-d95a87528a1d")
 		)
@@ -25115,6 +26159,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 120.6246 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 120.6246 278.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
 			(at 120.6246 278.13 0)
 			(hide yes)
 			(show_name no)
@@ -25210,6 +26276,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44cb6153-41f0-47c1-9b91-29945697878a")
 		)
@@ -25280,6 +26357,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 519.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07100KL"
+			(at 519.43 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25363,6 +26451,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 223.4946 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 223.4946 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 223.4946 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -25461,6 +26571,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R8BB105"
+			(at 492 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f1de3db-6905-4263-983c-fe13691038cb")
 		)
@@ -25482,7 +26603,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -25619,6 +26740,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R8BB105"
+			(at 492 50 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41228e39-12d8-425a-8ab2-08f704e8e232")
 		)
@@ -25688,6 +26820,28 @@
 			)
 		)
 		(property "Description" "8-bit I2C GPIO expander"
+			(at 460 118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "PCA9554PW,118"
+			(at 460 118 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "771-PCA9554PW-T"
 			(at 460 118 0)
 			(hide yes)
 			(show_name no)
@@ -25820,6 +26974,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "SM6T56AY"
+			(at 43.18 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d40e9d5d-a6a1-4254-9950-33cf0a47bd8e")
 		)
@@ -25889,6 +27054,28 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 33.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "126-221-160041-M3G"
+			(at 33.02 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "656-DX07S016JA2R1500"
 			(at 33.02 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -26024,6 +27211,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "SM6T56AY"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "96eee873-020a-4c50-ae91-79491a9a0fa8")
 		)
@@ -26095,6 +27293,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 140.97 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 140.97 220.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26263,6 +27472,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "SM6T56AY"
+			(at 27.94 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a44f4423-5793-4128-84a3-9d39fc9d8f1a")
 		)
@@ -26335,6 +27555,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.38 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.38 300.99 0)
 			(hide yes)
 			(show_name no)
@@ -26421,6 +27663,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 215.9 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26589,6 +27842,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 163.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46fbdbb1-e787-4b54-9283-1d9b28790e13")
 		)
@@ -26668,6 +27932,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07100KL"
+			(at 519.43 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "52fd30b5-1331-45ee-8559-09825e903c7a")
 		)
@@ -26737,6 +28012,17 @@
 			)
 		)
 		(property "Description" "Capacitor"
+			(at 397 233 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
 			(at 397 233 0)
 			(hide yes)
 			(show_name no)
@@ -26826,6 +28112,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67bb9c88-38ac-4891-8b04-506a4d0eca89")
 		)
@@ -26897,6 +28194,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 341.63 0)
 			(hide yes)
 			(show_name no)
@@ -26993,6 +28312,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-072ML"
+			(at 246.3546 266.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b6ba672c-fb8f-4926-9a0e-541830b9152c")
 		)
@@ -27014,7 +28344,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -27151,6 +28481,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07100KL"
+			(at 519.43 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c262ba97-be88-4eb8-8f25-c08c475b8b59")
 		)
@@ -27226,6 +28567,28 @@
 			)
 		)
 		(property "Description" "60A Id, 100V Vds, OptiMOS N-Channel Power MOSFET, 9.8mOhm Ron, Qg (typ) 22.0nC, PG-TDSON-8"
+			(at 153.67 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 153.67 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
 			(at 153.67 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -27324,6 +28687,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 497 314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 497 314 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "48e9b9cc-bbee-4b68-ac75-3b12aeb88cb1")
 		)
@@ -27397,6 +28782,28 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 341.63 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "126-221-160041-M3G"
+			(at 341.63 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "656-DX07S016JA2R1500"
 			(at 341.63 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -27536,6 +28943,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 223.4946 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 223.4946 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "5d1353b4-4183-4725-8f5f-defa6b7ea956")
 		)
@@ -27624,6 +29053,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 402 330 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 402 330 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1bca050-283f-44fe-a0bb-541a19c1674b")
 		)
@@ -27696,6 +29147,28 @@
 			)
 		)
 		(property "Description" "Quad AND: CC enables gated by SWAP / nSWAP"
+			(at 537 223 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "74LVC08AS14-13"
+			(at 537 223 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "621-74LVC08AS14-13"
 			(at 537 223 0)
 			(hide yes)
 			(show_name no)
@@ -27824,6 +29297,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP3905(TPL,E"
+			(at 226.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP3905TPLE"
+			(at 226.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "140d7df1-c9ae-4c12-8e51-dd69a1a34307")
 		)
@@ -27900,6 +29395,17 @@
 			)
 		)
 		(property "Description" "600W unidirectional Transil Transient Voltage Suppressor, 56Vrwm, DO-214AA"
+			(at 27.94 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "SM6T56AY"
 			(at 27.94 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -27989,6 +29495,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 215.9 323.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a95b6863-cea8-45da-817c-35db278ae5bd")
 		)
@@ -28060,6 +29577,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 226.0346 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 226.0346 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -28161,6 +29700,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 259.0546 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 259.0546 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "67e1323e-8153-43cf-9104-a8213cb12ad0")
 		)
@@ -28239,6 +29800,28 @@
 			)
 		)
 		(property "Description" "3.3V LDO for expander + logic (5V_CTRL -> 3V3_CTRL)"
+			(at 450 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "AP2112K-3.3TRG1"
+			(at 450 58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "621-AP2112K-3.3TRG1"
 			(at 450 58 0)
 			(hide yes)
 			(show_name no)
@@ -28329,6 +29912,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.3546 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.3546 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.3546 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -28430,6 +30035,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSC098N10NS5"
+			(at 153.67 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "726-BSC094N06LS5ATMA"
+			(at 153.67 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "6ff7c115-fa40-4b71-a134-c4dbe5d584c6")
 		)
@@ -28518,6 +30145,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 214.63 280.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f46269f-f40b-419b-be00-740f9386969d")
 		)
@@ -28597,6 +30235,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 344.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cba90b0d-e61c-47b5-b0a6-8593bbf27e46")
 		)
@@ -28666,6 +30315,28 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+			(at 34.29 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "126-221-160041-M3G"
+			(at 34.29 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "656-DX07S016JA2R1500"
 			(at 34.29 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -28800,6 +30471,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 402 282 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 402 282 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "60189e0f-1151-4b70-8ab0-7ed24bb1a80a")
 		)
@@ -28875,6 +30568,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.38 321.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
 			(at 119.38 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -28963,6 +30678,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 262.89 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "R05C1TF05S-R"
+			(at 262.89 377.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "919-R05C1TF05S-R"
 			(at 262.89 377.19 0)
 			(hide yes)
 			(show_name no)
@@ -29082,6 +30819,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
+			(at 246.38 383.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2abec0aa-b6ae-444e-8180-f14cc66a3366")
 		)
@@ -29151,6 +30899,17 @@
 			)
 		)
 		(property "Description" "Capacitor"
+			(at 400.05 374.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
 			(at 400.05 374.65 0)
 			(hide yes)
 			(show_name no)
@@ -29242,6 +31001,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 226.0346 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
+			(at 226.0346 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b60e13f-174b-4096-ad6e-21df01ebe779")
 		)
@@ -29317,6 +31098,28 @@
 			)
 		)
 		(property "Description" "LED sink: IN1->OUT A CC"
+			(at 402 298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 402 298 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
 			(at 402 298 0)
 			(hide yes)
 			(show_name no)
@@ -29488,6 +31291,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 497 282 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 497 282 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ab4ef69-589b-4f65-b25e-f3b67df367ba")
 		)
@@ -29570,6 +31395,17 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "CC0603KRX7R9BB104"
+			(at 461.01 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84d58198-8735-4f4c-83fd-969d403ac857")
 		)
@@ -29640,6 +31476,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 213.3854 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 213.3854 234.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29809,6 +31656,28 @@
 				)
 			)
 		)
+		(property "Manufacturer Part Number or Seeed SKU" "TLP172AM(TPL,E"
+			(at 119.3546 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "757-TLP172AMTPRE"
+			(at 119.3546 341.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15e77343-6676-45d4-a26f-c600eb82058e")
 		)
@@ -29885,6 +31754,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 109.22 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 109.22 234.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
