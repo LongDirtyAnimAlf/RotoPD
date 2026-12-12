@@ -643,7 +643,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -658,7 +658,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "USBSwitcherV004.csv",
+    "bom_export_filename": "USBSwitcherV008.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ";",
@@ -713,7 +713,7 @@
           "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
