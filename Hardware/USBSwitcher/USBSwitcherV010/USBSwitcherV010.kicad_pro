@@ -820,13 +820,13 @@
         "uuid": "00000000-0000-0000-0000-000000000001"
       }
     ],
-    "used_designators": "C8-14,H5-9,J5,J8-11",
+    "used_designators": "C8-14,D5-6,H5-9,J5,J8-11,Q25-26,R49-51",
     "variants": []
   },
   "sheets": [
     [
       "00000000-0000-0000-0000-000000000001",
-      "USBSwitcherV009"
+      "USBSwitcherV010"
     ]
   ],
   "text_variables": {},
