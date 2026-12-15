@@ -17933,7 +17933,7 @@
 		)
 		(uuid "2b046f06-d7dc-4294-a587-7c9378ac0239")
 	)
-	(label "VBUS_CHARGER"
+	(label "VBUS_CH"
 		(at 50.8 39.37 0)
 		(effects
 			(font
@@ -18423,7 +18423,7 @@
 		)
 		(uuid "57754583-8dbb-4669-8618-32090df4b014")
 	)
-	(label "VBUS_CHARGER"
+	(label "VBUS_CH"
 		(at 314.96 365.76 0)
 		(effects
 			(font
@@ -18613,7 +18613,7 @@
 		)
 		(uuid "62c28c49-13f8-4742-92a4-665f6d8f1133")
 	)
-	(label "VBUS_CHARGER"
+	(label "VBUS_CH"
 		(at 27.94 135.89 0)
 		(effects
 			(font
