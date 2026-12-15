@@ -11356,6 +11356,12 @@
 		(uuid "085c8713-43e9-468a-977b-c5a8c912be3c")
 	)
 	(junction
+		(at 331.47 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0af0e0a6-51b2-4d81-acc3-f86e530a87df")
+	)
+	(junction
 		(at 307.34 387.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11384,6 +11390,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17a36f52-d58f-4029-a74a-e0c9d33b9f0a")
+	)
+	(junction
+		(at 318.77 330.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17b8c237-91a1-4934-a514-a85fe54553b8")
 	)
 	(junction
 		(at 246.3546 260.35)
@@ -11438,6 +11450,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2921f3b9-3eb5-4151-939b-e46da31e6771")
+	)
+	(junction
+		(at 331.47 330.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33aeb917-148e-4d2d-953a-beb57d1d3952")
 	)
 	(junction
 		(at 318.77 382.27)
@@ -11518,6 +11536,12 @@
 		(uuid "56835351-c865-4eaf-8140-2c72e1f41611")
 	)
 	(junction
+		(at 325.12 330.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "56eea777-16db-49ae-924a-10b9d56306f2")
+	)
+	(junction
 		(at 245.11 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11548,7 +11572,7 @@
 		(uuid "6fa4346b-dbf4-4e11-848b-446c9b475a71")
 	)
 	(junction
-		(at 330.2 241.3)
+		(at 325.12 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70a5f9fd-ffac-43b0-bf96-e9ef4353b6bb")
@@ -11692,7 +11716,7 @@
 		(uuid "b21d84fe-cefb-41e5-aef4-81b8e0144f04")
 	)
 	(junction
-		(at 330.2 203.2)
+		(at 325.12 218.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bae89fa5-6118-420c-aa8a-4445d386f236")
@@ -11786,6 +11810,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f51a3d43-7f94-47a9-a77d-81dfc33a088a")
+	)
+	(junction
+		(at 318.77 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8c374bf-87b2-4383-b579-ec1113d2d513")
+	)
+	(junction
+		(at 325.12 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fba5abf3-b403-4e82-90e6-bc666fb8c9e8")
 	)
 	(no_connect
 		(at 49.53 248.92)
@@ -11909,7 +11945,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 186.69) (xy 330.2 203.2)
+			(xy 325.12 201.93) (xy 325.12 218.44)
 		)
 		(stroke
 			(width 0)
@@ -12099,7 +12135,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.92 314) (xy 394.38 314)
+			(xy 408.94 314.45) (xy 406.4 314.45)
 		)
 		(stroke
 			(width 0)
@@ -12429,6 +12465,16 @@
 	)
 	(wire
 		(pts
+			(xy 341.63 320.04) (xy 344.17 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "197172ff-2a13-4e95-afe6-bab0b38ce497")
+	)
+	(wire
+		(pts
 			(xy 351.79 378.46) (xy 356.87 378.46)
 		)
 		(stroke
@@ -12496,6 +12542,16 @@
 			(type default)
 		)
 		(uuid "1ac1132b-f612-4a9b-9651-fff917bae143")
+	)
+	(wire
+		(pts
+			(xy 331.47 330.2) (xy 331.47 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b49372d-df0e-445f-9d58-553916c2707e")
 	)
 	(wire
 		(pts
@@ -12749,7 +12805,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 311.46) (xy 409.62 311.46)
+			(xy 419.1 311.91) (xy 421.64 311.91)
 		)
 		(stroke
 			(width 0)
@@ -13389,7 +13445,7 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 231.14) (xy 311.15 231.14)
+			(xy 308.61 246.38) (xy 306.07 246.38)
 		)
 		(stroke
 			(width 0)
@@ -13489,7 +13545,27 @@
 	)
 	(wire
 		(pts
-			(xy 396.92 330) (xy 394.38 330)
+			(xy 318.77 292.1) (xy 325.12 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44f9492b-a12d-49c9-bb54-39ad43fdb3b3")
+	)
+	(wire
+		(pts
+			(xy 308.61 320.04) (xy 306.07 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4529ba86-438a-42b9-b18c-e97157031998")
+	)
+	(wire
+		(pts
+			(xy 408.94 330.45) (xy 406.4 330.45)
 		)
 		(stroke
 			(width 0)
@@ -13609,7 +13685,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 241.3) (xy 323.85 241.3)
+			(xy 325.12 256.54) (xy 318.77 256.54)
 		)
 		(stroke
 			(width 0)
@@ -13629,7 +13705,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 279.46) (xy 409.62 279.46)
+			(xy 419.1 279.91) (xy 421.64 279.91)
 		)
 		(stroke
 			(width 0)
@@ -13669,7 +13745,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 203.2) (xy 336.55 203.2)
+			(xy 325.12 218.44) (xy 331.47 218.44)
 		)
 		(stroke
 			(width 0)
@@ -13849,7 +13925,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 241.3) (xy 336.55 233.68)
+			(xy 331.47 256.54) (xy 331.47 248.92)
 		)
 		(stroke
 			(width 0)
@@ -13949,6 +14025,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 330.2) (xy 331.47 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a1d46bd-af2a-49ae-99e6-7dc08c66f40f")
+	)
+	(wire
+		(pts
 			(xy 139.7 55.88) (xy 139.7 48.26)
 		)
 		(stroke
@@ -13956,6 +14042,16 @@
 			(type default)
 		)
 		(uuid "5a8fc4fb-e58e-495d-b95e-40e2c3dbeb5c")
+	)
+	(wire
+		(pts
+			(xy 368.3 320.04) (xy 370.84 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b433a30-73ce-4ad1-88fc-d962877abb1f")
 	)
 	(wire
 		(pts
@@ -14059,7 +14155,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 241.3) (xy 323.85 233.68)
+			(xy 318.77 256.54) (xy 318.77 248.92)
 		)
 		(stroke
 			(width 0)
@@ -14096,6 +14192,16 @@
 			(type default)
 		)
 		(uuid "65f03049-8e83-4eb8-a6a4-126f5d82e924")
+	)
+	(wire
+		(pts
+			(xy 293.37 330.2) (xy 318.77 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f2266f-397a-4644-b09f-fd679b915fd8")
 	)
 	(wire
 		(pts
@@ -14139,7 +14245,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 203.2) (xy 330.2 203.2)
+			(xy 318.77 218.44) (xy 325.12 218.44)
 		)
 		(stroke
 			(width 0)
@@ -14149,7 +14255,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 210.82) (xy 323.85 215.9)
+			(xy 318.77 226.06) (xy 318.77 231.14)
 		)
 		(stroke
 			(width 0)
@@ -14369,6 +14475,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 330.2) (xy 325.12 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "732649f7-f61f-4bc6-ae0b-a81a4b4055ba")
+	)
+	(wire
+		(pts
 			(xy 207.01 123.19) (xy 212.09 123.19)
 		)
 		(stroke
@@ -14449,6 +14565,26 @@
 	)
 	(wire
 		(pts
+			(xy 283.21 320.04) (xy 280.67 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76bb8b11-b629-4d06-91eb-a648601cbbcf")
+	)
+	(wire
+		(pts
+			(xy 318.77 299.72) (xy 318.77 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79014f7f-229e-4ce5-a651-28c9a5197568")
+	)
+	(wire
+		(pts
 			(xy 372.11 367.03) (xy 359.41 367.03)
 		)
 		(stroke
@@ -14469,7 +14605,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 210.82) (xy 336.55 215.9)
+			(xy 331.47 226.06) (xy 331.47 231.14)
 		)
 		(stroke
 			(width 0)
@@ -14509,7 +14645,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.92 282) (xy 394.38 282)
+			(xy 408.94 282.45) (xy 406.4 282.45)
 		)
 		(stroke
 			(width 0)
@@ -14709,7 +14845,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 295.46) (xy 409.62 295.46)
+			(xy 419.1 295.91) (xy 421.64 295.91)
 		)
 		(stroke
 			(width 0)
@@ -14719,13 +14855,23 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 241.3) (xy 330.2 243.84)
+			(xy 325.12 256.54) (xy 325.12 259.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "87b3e70c-4a41-490a-a7cb-01ad978eddb2")
+	)
+	(wire
+		(pts
+			(xy 358.14 330.2) (xy 358.14 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "883d10ac-fbdc-4c3f-98ae-ef7b34e4c2e4")
 	)
 	(wire
 		(pts
@@ -14839,7 +14985,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 241.3) (xy 336.55 241.3)
+			(xy 325.12 256.54) (xy 331.47 256.54)
 		)
 		(stroke
 			(width 0)
@@ -14989,7 +15135,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 332.54) (xy 409.62 332.54)
+			(xy 419.1 332.99) (xy 421.64 332.99)
 		)
 		(stroke
 			(width 0)
@@ -15046,6 +15192,16 @@
 			(type default)
 		)
 		(uuid "956d9625-9e97-436e-a34e-229d8b23cc95")
+	)
+	(wire
+		(pts
+			(xy 358.14 299.72) (xy 358.14 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "967e0338-f3a6-493e-8299-909f384c3a60")
 	)
 	(wire
 		(pts
@@ -15129,6 +15285,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 299.72) (xy 293.37 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a661798-cbb3-4699-ab80-3477ad414563")
+	)
+	(wire
+		(pts
 			(xy 444.3 233.16) (xy 441.76 233.16)
 		)
 		(stroke
@@ -15159,7 +15325,7 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 223.52) (xy 323.85 228.6)
+			(xy 318.77 238.76) (xy 318.77 243.84)
 		)
 		(stroke
 			(width 0)
@@ -15209,7 +15375,7 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 223.52) (xy 336.55 228.6)
+			(xy 331.47 238.76) (xy 331.47 243.84)
 		)
 		(stroke
 			(width 0)
@@ -15249,6 +15415,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 330.2) (xy 318.77 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a123fb7b-0c12-466f-8912-7b038370a1a8")
+	)
+	(wire
+		(pts
 			(xy 245.11 234.95) (xy 245.11 226.06)
 		)
 		(stroke
@@ -15266,6 +15442,16 @@
 			(type default)
 		)
 		(uuid "a13c2063-47f6-47ee-b33e-4c9ea65d9c29")
+	)
+	(wire
+		(pts
+			(xy 331.47 312.42) (xy 331.47 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a17a84c8-eb60-4f67-bcb5-e2c5516f344b")
 	)
 	(wire
 		(pts
@@ -15369,6 +15555,16 @@
 	)
 	(wire
 		(pts
+			(xy 318.77 312.42) (xy 318.77 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a63c6b10-8faa-4fe2-bb1c-204e7a0c0767")
+	)
+	(wire
+		(pts
 			(xy 444.3 225.54) (xy 441.76 225.54)
 		)
 		(stroke
@@ -15399,7 +15595,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 300.54) (xy 409.62 300.54)
+			(xy 419.1 300.99) (xy 421.64 300.99)
 		)
 		(stroke
 			(width 0)
@@ -15479,6 +15675,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 275.59) (xy 325.12 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b630fc-0e07-48bd-bcba-3fe8b515e10c")
+	)
+	(wire
+		(pts
 			(xy 372.11 378.46) (xy 372.11 389.89)
 		)
 		(stroke
@@ -15489,7 +15695,17 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 327.46) (xy 409.62 327.46)
+			(xy 325.12 330.2) (xy 318.77 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab2f9e19-d133-4fbb-9679-624bdc0ee8cc")
+	)
+	(wire
+		(pts
+			(xy 419.1 327.91) (xy 421.64 327.91)
 		)
 		(stroke
 			(width 0)
@@ -15519,7 +15735,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 316.54) (xy 409.62 316.54)
+			(xy 419.1 316.99) (xy 421.64 316.99)
 		)
 		(stroke
 			(width 0)
@@ -15629,6 +15845,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 292.1) (xy 358.14 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "affeb550-f407-4e90-97b1-f6555f9a216e")
+	)
+	(wire
+		(pts
 			(xy 137.16 66.04) (xy 144.78 66.04)
 		)
 		(stroke
@@ -15666,6 +15892,16 @@
 			(type default)
 		)
 		(uuid "b38d2772-7b51-4c28-b55e-41a8193aa42d")
+	)
+	(wire
+		(pts
+			(xy 293.37 330.2) (xy 293.37 322.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3d10170-545e-4198-9752-730a231d69eb")
 	)
 	(wire
 		(pts
@@ -15799,6 +16035,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 292.1) (xy 318.77 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbbe8cb8-62f1-49a7-a9ef-fd22d3541f51")
+	)
+	(wire
+		(pts
 			(xy 27.94 147.32) (xy 27.94 151.13)
 		)
 		(stroke
@@ -15889,7 +16135,7 @@
 	)
 	(wire
 		(pts
-			(xy 396.92 298) (xy 394.38 298)
+			(xy 408.94 298.45) (xy 406.4 298.45)
 		)
 		(stroke
 			(width 0)
@@ -16089,6 +16335,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 312.42) (xy 358.14 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc5ecad3-f6fb-47bd-a677-fb7d2c99a500")
+	)
+	(wire
+		(pts
 			(xy 25.4 77.47) (xy 33.02 77.47)
 		)
 		(stroke
@@ -16219,7 +16475,7 @@
 	)
 	(wire
 		(pts
-			(xy 407.08 284.54) (xy 409.62 284.54)
+			(xy 419.1 284.99) (xy 421.64 284.99)
 		)
 		(stroke
 			(width 0)
@@ -16419,6 +16675,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 299.72) (xy 331.47 304.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8c39518-490e-4435-a6df-d737483641e6")
+	)
+	(wire
+		(pts
 			(xy 228.5746 81.28) (xy 245.0846 81.28)
 		)
 		(stroke
@@ -16486,6 +16752,16 @@
 			(type default)
 		)
 		(uuid "dce5eb0b-7919-4288-a40d-a190f31e6dba")
+	)
+	(wire
+		(pts
+			(xy 293.37 312.42) (xy 293.37 317.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcfe99f4-17b4-4a02-8efa-2876cb83656e")
 	)
 	(wire
 		(pts
@@ -16769,6 +17045,16 @@
 	)
 	(wire
 		(pts
+			(xy 331.47 330.2) (xy 358.14 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b05e7e-ef1e-495f-a574-4030273a1804")
+	)
+	(wire
+		(pts
 			(xy 524.3 212.84) (xy 521.76 212.84)
 		)
 		(stroke
@@ -17019,6 +17305,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 292.1) (xy 331.47 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f78a0df1-e854-4278-918a-3c1a34221666")
+	)
+	(wire
+		(pts
 			(xy 299.72 54.61) (xy 299.72 80.01)
 		)
 		(stroke
@@ -17119,7 +17415,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 231.14) (xy 349.25 231.14)
+			(xy 341.63 246.38) (xy 344.17 246.38)
 		)
 		(stroke
 			(width 0)
@@ -17398,7 +17694,7 @@
 		(uuid "1475a70d-525a-4c96-ae8d-1eff06ab305a")
 	)
 	(label "GND_CTRL"
-		(at 409.62 316.54 0)
+		(at 421.64 316.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17458,7 +17754,7 @@
 		(uuid "192b6fb2-dff0-4e35-a53c-2969de885604")
 	)
 	(label "GND_CTRL"
-		(at 409.62 332.54 0)
+		(at 421.64 332.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17718,7 +18014,7 @@
 		(uuid "3273f469-e3e1-455b-8297-06120d656049")
 	)
 	(label "SWAP"
-		(at 311.15 231.14 180)
+		(at 306.07 246.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17738,7 +18034,7 @@
 		(uuid "344c45b2-2146-454c-835d-f665d0800d47")
 	)
 	(label "GND_CTRL"
-		(at 409.62 300.54 0)
+		(at 421.64 300.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17798,7 +18094,7 @@
 		(uuid "3a29c713-23a2-4560-a0b1-481d9fd37795")
 	)
 	(label "SINK_1B_CC"
-		(at 409.62 327.46 0)
+		(at 421.64 327.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18106,6 +18402,16 @@
 			(justify left bottom)
 		)
 		(uuid "568c9de1-4c28-4018-8e90-942f49bf2437")
+	)
+	(label "IN2_MAIN_EN"
+		(at 370.84 320.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "570dcadf-b310-47ad-bef4-5b3e8caf25e3")
 	)
 	(label "GND_CTRL"
 		(at 525.78 114.3 0)
@@ -18738,7 +19044,7 @@
 		(uuid "8673186a-12db-4751-b446-d4a14b0eb133")
 	)
 	(label "DRV_1A_CC"
-		(at 394.38 298 180)
+		(at 406.4 298.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18778,7 +19084,7 @@
 		(uuid "87ab8c1b-ac82-4cbf-82dd-2b46b41361f1")
 	)
 	(label "DRV_1B_MAIN"
-		(at 394.38 314 180)
+		(at 406.4 314.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18788,7 +19094,7 @@
 		(uuid "891e8993-105c-472d-bc05-040a528ea75e")
 	)
 	(label "GND_CTRL"
-		(at 330.2 243.84 270)
+		(at 325.12 259.08 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18848,7 +19154,7 @@
 		(uuid "8dfe9710-67f3-417f-8600-2b9516081261")
 	)
 	(label "SINK_1B_MAIN"
-		(at 409.62 311.46 0)
+		(at 421.64 311.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18886,6 +19192,16 @@
 			(justify left bottom)
 		)
 		(uuid "90c0f088-ecd0-464b-8e5d-5e5ba860e8e8")
+	)
+	(label "IN1_CC_EN"
+		(at 306.07 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "918cf429-a8f3-4747-8868-dea7c3147237")
 	)
 	(label "IN2_MAIN_EN"
 		(at 378.46 63.5 0)
@@ -18956,6 +19272,16 @@
 			(justify right bottom)
 		)
 		(uuid "9658a7fd-c3db-43c0-9d70-13a0d7fa13b0")
+	)
+	(label "IN2_CC_EN"
+		(at 344.17 320.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "968e2f3a-7914-4f95-bb4a-30609789bdb4")
 	)
 	(label "A1_SEL"
 		(at 400.05 134.62 180)
@@ -19058,7 +19384,7 @@
 		(uuid "9ea9ffbf-85e8-48ba-a939-fafeab277c5d")
 	)
 	(label "SINK_1A_MAIN"
-		(at 409.62 279.46 0)
+		(at 421.64 279.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19348,7 +19674,7 @@
 		(uuid "bef9ef79-4d1f-45f6-b63f-7cdbc52e22af")
 	)
 	(label "GND_CTRL"
-		(at 409.62 284.54 0)
+		(at 421.64 284.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19497,6 +19823,16 @@
 		)
 		(uuid "cbd135d6-b4fa-4d6b-9e6c-4be741b977db")
 	)
+	(label "+5V_CTRL"
+		(at 325.12 275.59 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ce2c6b0b-3e68-4757-bab2-dd05199c523a")
+	)
 	(label "SINK_2A_MAIN"
 		(at 99.06 290.83 0)
 		(effects
@@ -19508,7 +19844,7 @@
 		(uuid "ce369502-1468-4bd8-af20-d796cca512aa")
 	)
 	(label "+5V_CTRL"
-		(at 330.2 186.69 270)
+		(at 325.12 201.93 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19638,7 +19974,7 @@
 		(uuid "e02a8949-b7ce-44d4-a83b-92226fffd20f")
 	)
 	(label "SINK_1A_CC"
-		(at 409.62 295.46 0)
+		(at 421.64 295.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19668,7 +20004,7 @@
 		(uuid "e311338d-1c01-45d1-8294-e1a63a0ebdf1")
 	)
 	(label "DRV_1B_CC"
-		(at 394.38 330 180)
+		(at 406.4 330.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19807,8 +20143,18 @@
 		)
 		(uuid "f2bc6513-58f6-4c2c-8dab-7b5247cc7060")
 	)
+	(label "IN1_MAIN_EN"
+		(at 280.67 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f4116a54-c1f9-454a-9129-7d1e26bc2780")
+	)
 	(label "DRV_1A_MAIN"
-		(at 394.38 282 180)
+		(at 406.4 282.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19858,7 +20204,7 @@
 		(uuid "f6a6086d-2aef-4aed-ae92-c29d068331f9")
 	)
 	(label "nSWAP"
-		(at 349.25 231.14 0)
+		(at 344.17 246.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19926,6 +20272,16 @@
 			(justify left bottom)
 		)
 		(uuid "f9b682ea-6d92-4a82-9f9f-25121bedce81")
+	)
+	(label "GND_CTRL"
+		(at 325.12 332.74 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fa3929c8-2046-416c-8c88-a9e3158f0deb")
 	)
 	(label "GND_CTRL"
 		(at 412.75 111.76 0)
@@ -21365,7 +21721,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 323.85 207.01 0)
+		(at 318.77 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21375,7 +21731,7 @@
 		(dnp no)
 		(uuid "1a0073db-761f-4ce9-9936-0eb1b987ae46")
 		(property "Reference" "R49"
-			(at 325.882 207.01 90)
+			(at 320.802 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21385,7 +21741,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 323.85 207.01 90)
+			(at 318.77 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21395,7 +21751,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 322.072 207.01 90)
+			(at 316.992 222.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21406,7 +21762,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 323.85 207.01 0)
+			(at 318.77 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21417,7 +21773,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 323.85 207.01 0)
+			(at 318.77 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21428,7 +21784,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
-			(at 323.85 207.01 90)
+			(at 318.77 222.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21455,7 +21811,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 323.85 219.71 90)
+		(at 318.77 234.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21466,7 +21822,7 @@
 		(fields_autoplaced yes)
 		(uuid "1c5c1053-63bc-4018-bb79-e1bd2a70e829")
 		(property "Reference" "D5"
-			(at 327.66 220.0274 90)
+			(at 322.58 235.2674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21477,7 +21833,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 327.66 222.5674 90)
+			(at 322.58 237.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21488,7 +21844,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 323.85 219.71 0)
+			(at 318.77 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21499,7 +21855,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 323.85 219.71 0)
+			(at 318.77 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21510,7 +21866,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 323.85 219.71 0)
+			(at 318.77 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21521,7 +21877,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 323.85 219.71 0)
+			(at 318.77 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21736,6 +22092,96 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 331.47 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2718f5a7-fb44-4fee-9bac-c2cc113b61c6")
+		(property "Reference" "R52"
+			(at 333.502 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 331.47 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 329.692 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 331.47 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 331.47 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "760fb98e-bb0f-4382-81a7-34efdbc0f9dc")
+		)
+		(pin "2"
+			(uuid "b24e4452-5e01-416c-b998-c5d67376680c")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Custom:74LVC1G04")
 		(at 397 215 0)
 		(unit 1)
@@ -21840,6 +22286,201 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "U28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 293.37 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2929711b-623f-43a2-85ff-68397e78863d")
+		(property "Reference" "R53"
+			(at 295.402 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 293.37 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 291.592 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 293.37 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 293.37 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91b511a4-6100-44cc-b379-9a6594b497ee")
+		)
+		(pin "2"
+			(uuid "c11b62d8-b32f-49ee-8dc7-a9f4f63ca241")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:Q_NMOS_GSD_SOT23")
+		(at 336.55 320.04 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2b49d3db-ea60-42bf-a4fb-c503bb8e86ef")
+		(property "Reference" "Q28"
+			(at 336.55 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 336.55 325.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 336.55 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED sink: IN2->OUT A MAIN"
+			(at 336.55 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 336.55 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 336.55 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f61d668-b06a-4146-a7eb-b8a0b750f170")
+		)
+		(pin "2"
+			(uuid "26f7d773-7338-45b1-9177-e9bc0d8dcb2a")
+		)
+		(pin "3"
+			(uuid "0578257c-cce2-469d-b994-d83c6a7a4702")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "Q28")
 					(unit 1)
 				)
 			)
@@ -22775,7 +23416,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 341.63 231.14 0)
+		(at 336.55 246.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -22786,7 +23427,7 @@
 		(dnp no)
 		(uuid "337518b5-6f56-4e43-90f8-95a69ca9a120")
 		(property "Reference" "Q26"
-			(at 341.63 226.06 0)
+			(at 336.55 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22796,7 +23437,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 341.63 236.22 0)
+			(at 336.55 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22806,7 +23447,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 341.63 231.14 0)
+			(at 336.55 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22817,7 +23458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 341.63 231.14 0)
+			(at 336.55 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22828,7 +23469,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN2->OUT A MAIN"
-			(at 341.63 231.14 0)
+			(at 336.55 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22839,7 +23480,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 341.63 231.14 0)
+			(at 336.55 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22850,7 +23491,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 341.63 231.14 0)
+			(at 336.55 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23564,6 +24205,111 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:Q_NMOS_GSD_SOT23")
+		(at 363.22 320.04 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "423d29b6-5b89-4c94-aab5-8c69f06f5c69")
+		(property "Reference" "Q30"
+			(at 363.22 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 363.22 325.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED sink: IN2->OUT A MAIN"
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 363.22 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e786891-c037-4238-b2c0-b4eb6dadeedf")
+		)
+		(pin "2"
+			(uuid "85754f9d-a599-4574-8d97-38f99c255865")
+		)
+		(pin "3"
+			(uuid "dfec7c57-5ad9-47f0-b302-64e0320c3286")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "Q30")
 					(unit 1)
 				)
 			)
@@ -24906,6 +25652,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 293.37 308.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51d0c636-63db-480e-9117-9a7356fd9ad0")
+		(property "Reference" "D9"
+			(at 295.91 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED IN1_MAIN_EN"
+			(at 274.066 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 293.37 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 293.37 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 293.37 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c48891c6-d102-4121-afb5-f352f7c61b68")
+		)
+		(pin "2"
+			(uuid "f9003578-5dc8-4f77-a597-a6cb7f0bd76d")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 368.3 386.08 180)
 		(unit 1)
@@ -25080,6 +25918,98 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 318.77 308.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57793d51-880e-4fb1-a1e8-dd99df2b02d1")
+		(property "Reference" "D7"
+			(at 320.802 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED IN1_CC_EN"
+			(at 302.006 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 318.77 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 318.77 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 318.77 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ae7f1e5-cb1b-4172-92d7-d12a45ed6156")
+		)
+		(pin "2"
+			(uuid "6070e2a9-f1e4-4ab8-ae01-4ad0c51ef37c")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -25771,7 +26701,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 318.77 231.14 0)
+		(at 313.69 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25781,7 +26711,7 @@
 		(dnp no)
 		(uuid "659e895a-6219-4106-9550-cd86bd46db7b")
 		(property "Reference" "Q25"
-			(at 318.77 226.06 0)
+			(at 313.69 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25791,7 +26721,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 318.77 236.22 0)
+			(at 313.69 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25801,7 +26731,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 318.77 231.14 0)
+			(at 313.69 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25812,7 +26742,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 318.77 231.14 0)
+			(at 313.69 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25823,7 +26753,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN2->OUT A MAIN"
-			(at 318.77 231.14 0)
+			(at 313.69 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25834,7 +26764,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 318.77 231.14 0)
+			(at 313.69 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25845,7 +26775,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 318.77 231.14 0)
+			(at 313.69 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26122,7 +27052,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 336.55 219.71 90)
+		(at 331.47 234.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26133,7 +27063,7 @@
 		(fields_autoplaced yes)
 		(uuid "68ee2697-7f16-4090-a71c-c473101c1423")
 		(property "Reference" "D6"
-			(at 340.36 220.0274 90)
+			(at 335.28 235.2674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26144,7 +27074,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 340.36 222.5674 90)
+			(at 335.28 237.8074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26155,7 +27085,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 336.55 219.71 0)
+			(at 331.47 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26166,7 +27096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 219.71 0)
+			(at 331.47 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26177,7 +27107,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 336.55 219.71 0)
+			(at 331.47 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26188,7 +27118,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 336.55 219.71 0)
+			(at 331.47 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26707,7 +27637,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 402 314 0)
+		(at 414.02 314.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26717,7 +27647,7 @@
 		(dnp no)
 		(uuid "6d284767-fbc6-4c52-b2e0-1365908a745b")
 		(property "Reference" "Q19"
-			(at 402 308.92 0)
+			(at 414.02 309.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26727,7 +27657,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 402 319.08 0)
+			(at 414.02 319.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26737,7 +27667,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 402 314 0)
+			(at 414.02 314.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26748,7 +27678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 402 314 0)
+			(at 414.02 314.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26759,7 +27689,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN1->OUT B MAIN"
-			(at 402 314 0)
+			(at 414.02 314.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26770,7 +27700,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 402 314 0)
+			(at 414.02 314.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26781,7 +27711,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 402 314 0)
+			(at 414.02 314.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27985,6 +28915,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 358.14 308.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85ea235f-7773-4019-b1a3-eba529df9050")
+		(property "Reference" "D10"
+			(at 352.298 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED IN2_MAIN_EN"
+			(at 360.426 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 358.14 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 358.14 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 358.14 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdd472e7-ff12-46fd-a55f-ae6438ccabb9")
+		)
+		(pin "2"
+			(uuid "901762fc-dfd4-4de0-b0e1-464d4afe1ef1")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 406.4 127 90)
 		(unit 1)
@@ -28743,6 +29765,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 331.47 308.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91fad555-d0cc-4f25-b946-a08ddb7e132d")
+		(property "Reference" "D8"
+			(at 327.152 308.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED IN2_CC_EN"
+			(at 333.248 308.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 331.47 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 331.47 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 331.47 308.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbe375bc-0ba3-4096-b98d-1f056d78e901")
+		)
+		(pin "2"
+			(uuid "e637014a-5d01-4788-9ab2-9fa4931b9337")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 406.4 104.14 90)
 		(unit 1)
@@ -28816,6 +29930,186 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 318.77 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94c5a48f-0153-43a8-8a4c-61427ab43cab")
+		(property "Reference" "R51"
+			(at 320.802 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 318.77 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 316.992 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 318.77 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 318.77 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cd327ed-ff6e-4c8e-8cac-ecef13e76862")
+		)
+		(pin "2"
+			(uuid "ba21772b-19b1-4772-8c65-70493d02a07b")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 358.14 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "975bae9f-f131-47c0-93c1-3a83e9e84b39")
+		(property "Reference" "R54"
+			(at 360.172 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330"
+			(at 358.14 295.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 356.362 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 358.14 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
+			(at 358.14 295.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "064d38ba-9fa8-4cfd-bd9e-b5ddf60cc04d")
+		)
+		(pin "2"
+			(uuid "18792133-cd14-48c2-a7e0-c629898cfe6d")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -29665,7 +30959,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 336.55 207.01 0)
+		(at 331.47 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29675,7 +30969,7 @@
 		(dnp no)
 		(uuid "ac0582a7-c451-4757-b6a2-94dd5a621027")
 		(property "Reference" "R50"
-			(at 338.582 207.01 90)
+			(at 333.502 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29685,7 +30979,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 336.55 207.01 90)
+			(at 331.47 222.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29695,7 +30989,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 334.772 207.01 90)
+			(at 329.692 222.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29706,7 +31000,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 207.01 0)
+			(at 331.47 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29717,7 +31011,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 336.55 207.01 0)
+			(at 331.47 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29728,7 +31022,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "RC0603FR-07330RL"
-			(at 336.55 207.01 90)
+			(at 331.47 222.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31416,7 +32710,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 402 330 0)
+		(at 414.02 330.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31426,7 +32720,7 @@
 		(dnp no)
 		(uuid "cf61bd03-0b67-458b-86bf-d22b45631418")
 		(property "Reference" "Q20"
-			(at 402 324.92 0)
+			(at 414.02 325.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31436,7 +32730,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 402 335.08 0)
+			(at 414.02 335.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31446,7 +32740,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 402 330 0)
+			(at 414.02 330.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31457,7 +32751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 402 330 0)
+			(at 414.02 330.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31468,7 +32762,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN1->OUT B CC"
-			(at 402 330 0)
+			(at 414.02 330.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31479,7 +32773,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 402 330 0)
+			(at 414.02 330.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31490,7 +32784,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 402 330 0)
+			(at 414.02 330.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32391,6 +33685,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Custom:Q_NMOS_GSD_SOT23")
+		(at 313.69 320.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da7fd522-bfe5-4b37-ab94-a0c3490f0b3d")
+		(property "Reference" "Q27"
+			(at 313.69 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 313.69 325.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 313.69 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED sink: IN2->OUT A MAIN"
+			(at 313.69 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 313.69 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 313.69 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25124fe4-c6f8-40ac-b8cb-d970d6676cd8")
+		)
+		(pin "2"
+			(uuid "3d0d9ba4-5b14-44d4-9e36-641a7b58be52")
+		)
+		(pin "3"
+			(uuid "b6b8dc20-07e8-4472-8dd7-eabd266c04bf")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "Q27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:BSC098N10NS5")
 		(at 153.67 262.89 270)
 		(mirror x)
@@ -32834,7 +34232,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 402 282 0)
+		(at 414.02 282.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32844,7 +34242,7 @@
 		(dnp no)
 		(uuid "e53db599-12e2-4dcb-aad9-e991ea2d7ed0")
 		(property "Reference" "Q17"
-			(at 402 276.92 0)
+			(at 414.02 277.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32854,7 +34252,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 402 287.08 0)
+			(at 414.02 287.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32864,7 +34262,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 402 282 0)
+			(at 414.02 282.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32875,7 +34273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 402 282 0)
+			(at 414.02 282.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32886,7 +34284,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN1->OUT A MAIN"
-			(at 402 282 0)
+			(at 414.02 282.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32897,7 +34295,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 402 282 0)
+			(at 414.02 282.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32908,7 +34306,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 402 282 0)
+			(at 414.02 282.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33175,6 +34573,110 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:Q_NMOS_GSD_SOT23")
+		(at 288.29 320.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8b6e90e-0b57-43b6-a2f7-e05a3f90220f")
+		(property "Reference" "Q29"
+			(at 288.29 314.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 288.29 325.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 288.29 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "LED sink: IN2->OUT A MAIN"
+			(at 288.29 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
+			(at 288.29 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 288.29 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fe7e962-a8a2-408e-832b-bf0e85bbe8f4")
+		)
+		(pin "2"
+			(uuid "b974fbb2-97d7-4d59-9b93-383d8f6f5fab")
+		)
+		(pin "3"
+			(uuid "60eaedf3-9254-4e7a-b094-964dcb08908f")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "Q29")
 					(unit 1)
 				)
 			)
@@ -33471,7 +34973,7 @@
 	)
 	(symbol
 		(lib_id "Custom:Q_NMOS_GSD_SOT23")
-		(at 402 298 0)
+		(at 414.02 298.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33481,7 +34983,7 @@
 		(dnp no)
 		(uuid "eebb7e4a-73a5-4497-a29a-fa853a85d06d")
 		(property "Reference" "Q18"
-			(at 402 292.92 0)
+			(at 414.02 293.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33491,7 +34993,7 @@
 			)
 		)
 		(property "Value" "BSS138"
-			(at 402 303.08 0)
+			(at 414.02 303.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33501,7 +35003,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 402 298 0)
+			(at 414.02 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33512,7 +35014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 402 298 0)
+			(at 414.02 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33523,7 +35025,7 @@
 			)
 		)
 		(property "Description" "LED sink: IN1->OUT A CC"
-			(at 402 298 0)
+			(at 414.02 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33534,7 +35036,7 @@
 			)
 		)
 		(property "Manufacturer Part Number or Seeed SKU" "BSS138-7-F"
-			(at 402 298 0)
+			(at 414.02 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33545,7 +35047,7 @@
 			)
 		)
 		(property "Mouser Part Number" "512-BSS138"
-			(at 402 298 0)
+			(at 414.02 298.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
