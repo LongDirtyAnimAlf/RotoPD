@@ -12305,6 +12305,16 @@
 	)
 	(wire
 		(pts
+			(xy 495.3 78.74) (xy 497.84 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1060f29f-6476-49ba-ad84-f127238cc28d")
+	)
+	(wire
+		(pts
 			(xy 27.94 119.38) (xy 27.94 123.19)
 		)
 		(stroke
@@ -14735,6 +14745,16 @@
 	)
 	(wire
 		(pts
+			(xy 487.68 91.44) (xy 485.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81627fdb-0bf0-44dc-9aac-e5be9a6eac26")
+	)
+	(wire
+		(pts
 			(xy 299.72 49.53) (xy 308.61 49.53)
 		)
 		(stroke
@@ -14772,6 +14792,16 @@
 			(type default)
 		)
 		(uuid "8247bc56-b5c5-4dc7-a3b2-cae32b093a77")
+	)
+	(wire
+		(pts
+			(xy 495.3 91.44) (xy 497.84 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8260a742-12aa-4cbc-b68f-37c381b134f3")
 	)
 	(wire
 		(pts
@@ -17465,6 +17495,16 @@
 	)
 	(wire
 		(pts
+			(xy 487.68 78.74) (xy 485.14 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffb3f5a9-5ede-4313-856e-d495cfc9a48d")
+	)
+	(wire
+		(pts
 			(xy 326.39 62.23) (xy 323.85 62.23)
 		)
 		(stroke
@@ -18023,6 +18063,16 @@
 		)
 		(uuid "3326e1a3-ad91-4214-932f-7c18402707ec")
 	)
+	(label "GND_CTRL"
+		(at 497.84 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3362ef5f-b7f9-477d-a963-460eeea69dec")
+	)
 	(label "+5V_CTRL"
 		(at 207.01 344.17 0)
 		(effects
@@ -18303,6 +18353,16 @@
 		)
 		(uuid "5132e272-352d-430d-a166-5ce982b5aadc")
 	)
+	(label "+5V_CTRL"
+		(at 485.14 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "52148458-4a45-4999-80e4-c6f84c282e49")
+	)
 	(label "GND_CTRL"
 		(at 467.36 138.43 0)
 		(effects
@@ -18352,6 +18412,16 @@
 			(justify left bottom)
 		)
 		(uuid "5457ab91-c52d-4338-80d1-1ad4c0c5131a")
+	)
+	(label "+5V_CTRL"
+		(at 485.14 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "550b9540-fe6c-40c5-aa4f-f81af23d5c46")
 	)
 	(label "SWAP"
 		(at 378.46 55.88 0)
@@ -19342,6 +19412,16 @@
 			(justify left bottom)
 		)
 		(uuid "9bfdc3ac-2251-40a7-a671-f3fba206ca9b")
+	)
+	(label "GND_CTRL"
+		(at 497.84 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c36e304-2529-44c3-a144-c834af0afa52")
 	)
 	(label "CC2_A"
 		(at 138.43 191.77 0)
@@ -22937,6 +23017,85 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:C_Cap")
+		(at 491.49 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f9cc236-4d8e-4fb6-836b-138de6acb412")
+		(property "Reference" "C15"
+			(at 491.49 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 491.49 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 491.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 491.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Capacitor"
+			(at 491.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2acc94a-9134-4182-b6cb-9cf7d610978d")
+		)
+		(pin "2"
+			(uuid "082bc756-41ca-4874-8ab5-bbfa38b3880a")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -30675,6 +30834,85 @@
 			(project "USBSwitcherV010"
 				(path "/00000000-0000-0000-0000-000000000001"
 					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:C_Cap")
+		(at 491.49 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a86c5855-8b82-4d33-8626-2751433ad24c")
+		(property "Reference" "C16"
+			(at 491.49 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 491.49 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 491.49 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 491.49 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Capacitor"
+			(at 491.49 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "112d5521-e8b6-40f1-91be-2d9720166627")
+		)
+		(pin "2"
+			(uuid "acd89d3e-d6cb-433b-b494-f565159b31b6")
+		)
+		(instances
+			(project "USBSwitcherV010"
+				(path "/00000000-0000-0000-0000-000000000001"
+					(reference "C16")
 					(unit 1)
 				)
 			)
