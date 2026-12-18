@@ -679,11 +679,11 @@ begin
           with MachinePresets[High(MachinePresets)] do
           begin
             ProductCode := TempList.Strings[0];
+            TypesBox.Items.Add(ProductCode);
             ProductBrand := 'Unknown';
             ProductModel := 'Unknown';
             if (TempList.Count>1) then ProductBrand := TempList.Strings[1];
             if (TempList.Count>2) then ProductModel := TempList.Strings[2];
-            TypesBox.Items.Add(ProductCode);
           end;
         end;
       end;
@@ -694,15 +694,14 @@ begin
    end
    else
    begin
+     // Always add a dummy preset
      SetLength(MachinePresets,1);
      with MachinePresets[High(MachinePresets)] do
      begin
-       ProductCode := TempList.Strings[0];
+       ProductCode := '0000';
+       TypesBox.Items.Add(ProductCode);
        ProductBrand := 'Unknown';
        ProductModel := 'Unknown';
-       if (TempList.Count>1) then ProductBrand := TempList.Strings[1];
-       if (TempList.Count>2) then ProductModel := TempList.Strings[2];
-       TypesBox.Items.Add(ProductCode);
      end;
    end;
   if TypesBox.Items.Count=1 then
@@ -1763,7 +1762,8 @@ end;
 
 procedure TPowerbankMainForm.SamplesBoxSelect(Sender: TObject);
 begin
-  Runnumber_edit.Text:=SamplesBox.Text;
+  PCurrentMachineSet^.ProductSampleNumber := StrtoIntDef(TComboBox(Sender).Text,0);
+  Runnumber_edit.Text:=InttoStr(PCurrentMachineSet^.ProductSampleNumber);
 end;
 
 procedure TPowerbankMainForm.TabChannelsChange(Sender: TObject);
@@ -1829,6 +1829,32 @@ begin
       Runname_edit.Text:=PCurrentMachineSet^.Runname;
       Runnumber_edit.Text:=PCurrentMachineSet^.Runnumber;
       MachineInfoMemo.Lines.CommaText:=PCurrentMachineSet^.Info;
+
+
+      // Do we have a ProductCode that is in the list of presets ?
+      // If found, set the combobox accordingly
+      TypesBox.ItemIndex:=TypesBox.Items.IndexOf(PCurrentMachineSet^.ProductCode);
+      if TypesBox.ItemIndex=-1 then TypesBox.Text:='Select battery type';
+
+      SamplesBox.ItemIndex:=SamplesBox.Items.IndexOf(InttoStr(PCurrentMachineSet^.ProductSampleNumber));
+      if SamplesBox.ItemIndex=-1 then SamplesBox.Text:='Select battery #';
+
+      TestsBox.ItemIndex:=TestsBox.Items.IndexOf(PCurrentMachineSet^.ActiveTestType.Name);
+      if TestsBox.ItemIndex=-1 then
+      begin
+        TestsBox.Text:='Select test type';
+        CurrentEdit.Text:='0';
+        VoltageEdit.Text:='0';
+        chkCurrentLimit.Checked:=false;
+        chkVoltageLimit.Checked:=false;
+      end
+      else
+      begin
+        CurrentEdit.Text:=InttoStr(PCurrentMachineSet^.ActiveTestType.Current);
+        VoltageEdit.Text:=InttoStr(PCurrentMachineSet^.ActiveTestType.Voltage);
+      end;
+
+
 
       GUIVoltage:=PCurrentMachineSet^.LatestMeasurementData.Voltage;
       GUICurrent:=PCurrentMachineSet^.LatestMeasurementData.Current;
@@ -2642,7 +2668,6 @@ end;
 procedure TPowerbankMainForm.SetControls(Sender: TObject);
 var
   MachineIdle:boolean;
-  LMP: TMachinePreset;
  begin
   if PCurrentMachineSet^.Active then
   begin
@@ -2717,24 +2742,6 @@ var
   Button2.Enabled:=MachineIdle;
   SourcePDODrawGrid.Enabled:=MachineIdle;
   SourceEPRPDODrawGrid.Enabled:=MachineIdle;
-
-
-  MachineIdle:=false;
-  for LMP in MachinePresets do
-  begin
-    if (LMP.ProductCode = PCurrentMachineSet^.ProductCode) then
-    begin
-      TypesBox.ItemIndex:=TypesBox.Items.IndexOf(LMP.ProductCode);
-      MachineIdle:=true;
-      break;
-    end;
-  end;
-  if (NOT MachineIdle) then
-  begin
-    TypesBox.ItemIndex:=-1;
-    TypesBox.Text:='Select battery type';
-  end;
-
 end;
 
 end.
