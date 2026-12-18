@@ -194,15 +194,15 @@ object PowerbankMainForm: TPowerbankMainForm
       Caption = 'Channels'
       ClientHeight = 695
       ClientWidth = 1205
-      object TabControl1: TTabControl
+      object TabChannels: TTabControl
         Left = 0
         Height = 695
         Top = 0
         Width = 1205
         HotTrack = True
         Images = ImageList1
-        OnChange = TabControl1Change
-        OnChanging = TabControl1Changing
+        OnChange = TabChannelsChange
+        OnChanging = TabChannelsChanging
         TabIndex = 0
         Tabs.Strings = (
           'Channel 0'
@@ -482,22 +482,9 @@ object PowerbankMainForm: TPowerbankMainForm
                 BorderSpacing.Left = 8
                 BorderSpacing.Right = 8
                 ItemHeight = 15
-                Items.Strings = (
-                  'TA0001 Powerocks Stone 3'
-                  'TA0002 Xtorm AL 420'
-                  'TA0003 ISY IAP 3001'
-                  'TA0004 TPLink TL - PB 10400'
-                  'TA0005 PURO BB60P1 WHI'
-                  'TA0006 Cellularline Freepower Multi 10000'
-                  'TA0007 Energea Duo 9000'
-                  'TA0008 PNY Powerpack T 7800'
-                  'TA0009 GP Powerbank 8400mAh'
-                  'TA00010 Samsung 8400mAh'
-                  'TA00011 iWalk Extreme Duo 8200mAh'
-                  'TA00012 Avanca Powerbar Pro 9000'
-                )
                 TabOrder = 0
                 Text = 'Select battery type'
+                OnChange = TypesBoxChange
                 OnDblClick = TypesBoxDblClick
                 OnSelect = TypesBoxSelect
               end
@@ -509,7 +496,7 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideRight.Side = asrBottom
                 Left = 216
                 Height = 23
-                Top = 61
+                Top = 119
                 Width = 176
                 Anchors = [akTop, akLeft, akRight]
                 BorderSpacing.Top = 8
@@ -522,16 +509,16 @@ object PowerbankMainForm: TPowerbankMainForm
               end
               object SamplesBox: TComboBox
                 AnchorSideLeft.Control = TypesBox
-                AnchorSideTop.Control = TypesBox
+                AnchorSideTop.Control = Model_edit
                 AnchorSideTop.Side = asrBottom
                 AnchorSideRight.Control = TypesBox
                 AnchorSideRight.Side = asrBottom
                 Left = 216
                 Height = 23
-                Top = 30
+                Top = 88
                 Width = 176
                 Anchors = [akTop, akLeft, akRight]
-                BorderSpacing.Top = 8
+                BorderSpacing.Top = 12
                 ItemHeight = 15
                 Items.Strings = (
                   '1'
@@ -596,9 +583,9 @@ object PowerbankMainForm: TPowerbankMainForm
               end
               object lblDischargeSettings: TLabel
                 AnchorSideTop.Side = asrBottom
-                Left = 218
+                Left = 216
                 Height = 13
-                Top = 90
+                Top = 168
                 Width = 106
                 BorderSpacing.Top = 20
                 Caption = 'Discharge Settings'
@@ -615,9 +602,9 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideTop.Control = lblDischargeSettings
                 AnchorSideTop.Side = asrBottom
                 AnchorSideBottom.Control = CurrentEdit
-                Left = 218
+                Left = 216
                 Height = 13
-                Top = 107
+                Top = 185
                 Width = 75
                 BorderSpacing.Top = 4
                 Caption = 'Current [mA]'
@@ -636,9 +623,9 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideRight.Side = asrBottom
                 AnchorSideBottom.Control = VoltageEdit
                 AnchorSideBottom.Side = asrCenter
-                Left = 218
+                Left = 216
                 Height = 23
-                Top = 124
+                Top = 202
                 Width = 87
                 BorderSpacing.Top = 4
                 NumbersOnly = True
@@ -650,9 +637,9 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideLeft.Control = CurrentEdit
                 AnchorSideTop.Control = CurrentEdit
                 AnchorSideTop.Side = asrBottom
-                Left = 218
+                Left = 216
                 Height = 19
-                Top = 147
+                Top = 225
                 Width = 45
                 Caption = 'Limit'
                 TabOrder = 5
@@ -663,7 +650,7 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideBottom.Control = VoltageEdit
                 Left = 305
                 Height = 13
-                Top = 105
+                Top = 183
                 Width = 74
                 Anchors = [akLeft, akBottom]
                 BorderSpacing.Top = 16
@@ -683,7 +670,7 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideRight.Side = asrBottom
                 Left = 305
                 Height = 23
-                Top = 124
+                Top = 202
                 Width = 87
                 Anchors = [akTop, akRight]
                 BorderSpacing.Left = 8
@@ -698,7 +685,7 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideTop.Side = asrBottom
                 Left = 305
                 Height = 19
-                Top = 147
+                Top = 225
                 Width = 45
                 Caption = 'Limit'
                 TabOrder = 7
@@ -932,13 +919,43 @@ object PowerbankMainForm: TPowerbankMainForm
                 AnchorSideBottom.Side = asrBottom
                 Left = 216
                 Height = 126
-                Top = 170
+                Top = 248
                 Width = 176
                 Anchors = [akTop, akLeft, akRight]
                 BorderSpacing.Top = 4
                 Caption = 'Realtime Vbus Data'
                 TabOrder = 16
                 OnResize = grpVADataResize
+              end
+              object Brand_edit: TEdit
+                AnchorSideLeft.Control = TypesBox
+                AnchorSideTop.Control = TypesBox
+                AnchorSideTop.Side = asrBottom
+                AnchorSideRight.Control = TypesBox
+                AnchorSideRight.Side = asrBottom
+                Left = 216
+                Height = 23
+                Top = 26
+                Width = 176
+                Anchors = [akTop, akLeft, akRight]
+                BorderSpacing.Top = 4
+                ReadOnly = True
+                TabOrder = 17
+              end
+              object Model_edit: TEdit
+                AnchorSideLeft.Control = TypesBox
+                AnchorSideTop.Control = Brand_edit
+                AnchorSideTop.Side = asrBottom
+                AnchorSideRight.Control = TypesBox
+                AnchorSideRight.Side = asrBottom
+                Left = 216
+                Height = 23
+                Top = 53
+                Width = 176
+                Anchors = [akTop, akLeft, akRight]
+                BorderSpacing.Top = 4
+                ReadOnly = True
+                TabOrder = 18
               end
             end
             object DisplaysPanel: TPanel

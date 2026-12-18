@@ -22,20 +22,20 @@
         <LoadedDesigner Value="True"/>
         <UsageCount Value="200"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="140"/>
-        <CursorPos Y="154"/>
+        <TopLine Value="2683"/>
+        <CursorPos X="8" Y="2700"/>
       </Unit>
       <Unit>
         <Filename Value="pddevice.pas"/>
         <IsPartOfProject Value="True"/>
         <UsageCount Value="200"/>
         <EditorIndex Value="-1"/>
-        <CursorPos X="15" Y="14"/>
+        <CursorPos X="26" Y="12"/>
       </Unit>
       <Unit>
         <Filename Value="..\Common\ap33772s.pas"/>
         <IsPartOfProject Value="True"/>
-        <UsageCount Value="137"/>
+        <UsageCount Value="141"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="3" Y="13"/>
       </Unit>
@@ -3282,8 +3282,8 @@
         <Loaded Value="True"/>
         <UsageCount Value="100"/>
         <EditorIndex Value="2"/>
-        <TopLine Value="1727"/>
-        <CursorPos X="17" Y="1751"/>
+        <TopLine Value="1720"/>
+        <CursorPos X="54" Y="1744"/>
       </Unit>
       <Unit>
         <Filename Value="C:\fpcupsystems\stable324\fpcsrc\rtl\objpas\sysutils\sysutilh.inc"/>
@@ -3572,7 +3572,7 @@
         <Filename Value="..\Common\usblibs\USB.pas"/>
         <UnitName Value="usb"/>
         <Loaded Value="True"/>
-        <UsageCount Value="60"/>
+        <UsageCount Value="62"/>
         <EditorIndex Value="5"/>
         <TopLine Value="166"/>
         <CursorPos X="27" Y="63"/>
@@ -3684,17 +3684,17 @@
       <Unit>
         <Filename Value="usbrotopd.pas"/>
         <Loaded Value="True"/>
-        <UsageCount Value="73"/>
+        <UsageCount Value="75"/>
         <EditorIndex Value="3"/>
-        <TopLine Value="38"/>
-        <CursorPos Y="43"/>
+        <TopLine Value="1264"/>
+        <CursorPos X="3" Y="1289"/>
       </Unit>
       <Unit>
         <Filename Value="usbboard.pas"/>
         <Loaded Value="True"/>
-        <UsageCount Value="73"/>
+        <UsageCount Value="75"/>
         <EditorIndex Value="4"/>
-        <TopLine Value="28"/>
+        <TopLine Value="4"/>
         <CursorPos X="36" Y="39"/>
       </Unit>
       <Unit>
@@ -3827,10 +3827,9 @@
         <ResourceBaseClass Value="Frame"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
-        <UsageCount Value="31"/>
+        <UsageCount Value="33"/>
         <EditorIndex Value="1"/>
-        <TopLine Value="250"/>
-        <CursorPos X="13" Y="265"/>
+        <CursorPos X="3" Y="17"/>
       </Unit>
       <Unit>
         <Filename Value="C:\fpcupsystems\stable324\lazarus\lcl\include\pagecontrol.inc"/>
@@ -4153,6 +4152,14 @@
         <TopLine Value="481"/>
         <CursorPos X="20" Y="498"/>
       </Unit>
+      <Unit>
+        <Filename Value="C:\fpcupsystems\stable324\fpcsrc\packages\rtl-generics\src\generics.collections.pas"/>
+        <UnitName Value="Generics.Collections"/>
+        <UsageCount Value="10"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1781"/>
+        <CursorPos Y="1796"/>
+      </Unit>
     </Units>
     <Debugger>
       <Backend Value="{162CE507-2F2C-4990-A8FE-4E98280B79D4}"/>
@@ -4160,120 +4167,123 @@
     <JumpHistory HistoryIndex="29">
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="2037" Column="14" TopLine="2024"/>
+        <Caret Line="249" Column="52" TopLine="225"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1490" Column="25" TopLine="1472"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="167" Column="26" TopLine="154"/>
+        <Caret Line="698" TopLine="684"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1458" Column="36" TopLine="1448"/>
+        <Caret Line="1785" Column="24" TopLine="1768"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
+        <Caret Line="1784" Column="60" TopLine="1769"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1453" Column="20" TopLine="1429"/>
+        <Caret Line="1989" Column="3" TopLine="1987"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1498" Column="59" TopLine="1474"/>
-      </Position>
-      <Position>
-        <Filename Value="usbboard.pas"/>
-        <Caret Line="87" Column="9" TopLine="70"/>
-      </Position>
-      <Position>
-        <Filename Value="usbboard.pas"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-        <Caret Line="1078" Column="89" TopLine="1054"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-        <Caret Line="1704" Column="92" TopLine="1679"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-        <Caret Line="1078" Column="84" TopLine="1064"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-        <Caret Line="1704" Column="92" TopLine="1679"/>
-      </Position>
-      <Position>
-        <Filename Value="..\Common\usbcpd.pas"/>
-        <Caret Line="1718" Column="44" TopLine="1693"/>
+        <Caret Line="1994" Column="5" TopLine="1970"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1498" Column="14" TopLine="1485"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="164" Column="19" TopLine="151"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="721" Column="26" TopLine="704"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="57" Column="13" TopLine="37"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="738" Column="9" TopLine="721"/>
+        <Caret Line="1988" TopLine="1977"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1498" Column="14" TopLine="1485"/>
+        <Caret Line="1787" Column="13" TopLine="1769"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1500" TopLine="1492"/>
+        <Caret Line="238" Column="21" TopLine="225"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1243" Column="9" TopLine="1240"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="164" Column="19" TopLine="151"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="738" TopLine="720"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="740" TopLine="720"/>
-      </Position>
-      <Position>
-        <Filename Value="usbrotopd.pas"/>
-        <Caret Line="721" Column="27" TopLine="714"/>
+        <Caret Line="2715" Column="5" TopLine="2687"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1243" Column="9" TopLine="1240"/>
+        <Caret Line="1981" Column="5" TopLine="1966"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1240" TopLine="1239"/>
+        <Caret Line="1987" Column="8" TopLine="1966"/>
       </Position>
       <Position>
         <Filename Value="main.pas"/>
-        <Caret Line="1239" TopLine="1238"/>
+        <Caret Line="1988" Column="27" TopLine="1966"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1989" Column="25" TopLine="1966"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1990" Column="25" TopLine="1966"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1991" Column="41" TopLine="1966"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1992" Column="42" TopLine="1967"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1993" Column="42" TopLine="1968"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2721" Column="13" TopLine="2696"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2714" Column="33" TopLine="2703"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="135" Column="17" TopLine="121"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1753" Column="23" TopLine="1728"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1826" Column="12" TopLine="1802"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1977" Column="17" TopLine="1952"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="1990" Column="17" TopLine="1965"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2000" Column="17" TopLine="1975"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2009" Column="17" TopLine="1984"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2093" Column="66" TopLine="2068"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2633" Column="26" TopLine="2606"/>
+      </Position>
+      <Position>
+        <Filename Value="main.pas"/>
+        <Caret Line="2700" Column="8" TopLine="2674"/>
       </Position>
     </JumpHistory>
     <RunParams>

@@ -55,7 +55,10 @@ type
   TMachineSet = record
     BoardAvailable         : boolean;
     Project                : string;
-    Product                : string;
+    ProductCode            : string;
+    ProductBrand           : string;
+    ProductModel           : string;
+    ProductSampleNumber    : byte;
     Runname                : string;
     Runnumber              : string;
     Info                   : string;
@@ -72,6 +75,13 @@ type
   end;
   PMachineSet = ^TMachineSet;
 
+  TMachinePreset = record
+    ProductCode            : string;
+    ProductBrand           : string;
+    ProductModel           : string;
+  end;
+
+
   TUSBPDController = class(TUSBPD)
   end;
 
@@ -87,6 +97,8 @@ type
     CurrentEdit: TEdit;
     DisplaysPanel: TPanel;
     Edit1: TEdit;
+    Brand_edit: TEdit;
+    Model_edit: TEdit;
     FileLabel: TLabel;
     FilenameEdit: TEdit;
     GroupBox1: TGroupBox;
@@ -136,7 +148,7 @@ type
     SourcePDODrawGrid: TDrawGrid;
     StartStopSpeedButton: TSpeedButton;
     StaticText1: TStaticText;
-    TabControl1: TTabControl;
+    TabChannels: TTabControl;
     LogSheet: TTabSheet;
     TestInfoMemo: TMemo;
     TestsBox: TComboBox;
@@ -178,13 +190,14 @@ type
     procedure DataStoreTimerTimer(Sender: TObject);
     procedure EditChangeEmptyCheck(Sender: TObject);
     procedure SamplesBoxSelect(Sender: TObject);
-    procedure TabControl1Change(Sender: TObject);
-    procedure TabControl1Changing(Sender: TObject; var AllowChange: Boolean);
+    procedure TabChannelsChange(Sender: TObject);
+    procedure TabChannelsChanging(Sender: TObject; var AllowChange: Boolean);
     procedure TestsBoxChange(Sender: TObject);
     procedure ProgressStepperTimerTimer({%H-}Sender: TObject);
     procedure TestsBoxDblClick(Sender: TObject);
     procedure TestsBoxSelect(Sender: TObject);
     procedure tsOverview2Resize(Sender: TObject);
+    procedure TypesBoxChange(Sender: TObject);
     procedure TypesBoxDblClick(Sender: TObject);
     procedure TypesBoxSelect(Sender: TObject);
     procedure UpdateTimerTimer({%H-}Sender: TObject);
@@ -194,6 +207,7 @@ type
   strict private
     MachineBox          : array[1..MAXBOARDS] of TFrameSimple;
     MachineSet          : array[1..MAXBOARDS] of TMachineSet;
+    MachinePresets      : array of TMachinePreset;
 
     DD                  : TDataDevice;
 
@@ -278,6 +292,7 @@ Const
   VBUSCOLOR                    = TColor($80FF80);
   ENERGYCOLOR                  = clYellow;
   POWERCOLOR                   = clFuchsia;
+  SettingsFile                 = 'types.dat';
 
 {$ifdef MsWindows}
 procedure ProcessControlMessages(Ctrl: TWinControl);
@@ -351,8 +366,11 @@ end;
 
 procedure TPowerbankMainForm.FormCreate(Sender: TObject);
 var
-  Ini     : TIniFile;
-  i       : integer;
+  Ini          : TIniFile;
+  i            : integer;
+  F            : textfile;
+  TempList     : TStringList;
+  Dataline     : ansistring;
 begin
   ApplicationDirectory:=ExtractFilePath(Application.ExeName);
 
@@ -625,9 +643,68 @@ begin
   end;
 
 
-  if FileExists('types.dat')
-     then TypesBox.Items.LoadFromFile('types.dat')
-     else TypesBox.Items.SaveToFile('types.dat');
+  if (NOT (FileExists(ExtractFilePath(Application.ExeName) + SettingsFile))) then with FormatSettings do
+  begin
+    AssignFile(F, ExtractFilePath(Application.ExeName) + Settingsfile);
+    try
+     Rewrite(F);
+     begin
+       //Writeln(F,'Code'+ListSeparator+'Name'+ListSeparator+'Type'+ListSeparator);
+       Writeln(F,'B001'+ListSeparator+'BrandName'+ListSeparator+'BatteryType');
+     end;
+    finally
+     CloseFile(F);
+    end;
+  end;
+
+  if FileExists(ExtractFilePath(Application.ExeName) + SettingsFile) then
+  begin
+    TempList:=TStringList.Create;
+    AssignFile(F, ExtractFilePath(Application.ExeName) + SettingsFile);
+    Reset(F);
+    try
+      // Read first line containing titles
+      //if (NOT Eof(F)) then Readln(F,Dataline);
+
+      TempList.Delimiter:=';';
+      TempList.StrictDelimiter:=True;
+
+      while (NOT EOF(F)) do
+      begin
+        Readln(F,Dataline);
+        TempList.DelimitedText:=Dataline;
+        if (TempList.Count>0) then
+        begin
+          SetLength(MachinePresets,Length(MachinePresets)+1);
+          with MachinePresets[High(MachinePresets)] do
+          begin
+            ProductCode := TempList.Strings[0];
+            ProductBrand := 'Unknown';
+            ProductModel := 'Unknown';
+            if (TempList.Count>1) then ProductBrand := TempList.Strings[1];
+            if (TempList.Count>2) then ProductModel := TempList.Strings[2];
+            TypesBox.Items.Add(ProductCode);
+          end;
+        end;
+      end;
+    finally
+     CloseFile(F);
+     TempList.Free;
+    end;
+   end
+   else
+   begin
+     SetLength(MachinePresets,1);
+     with MachinePresets[High(MachinePresets)] do
+     begin
+       ProductCode := TempList.Strings[0];
+       ProductBrand := 'Unknown';
+       ProductModel := 'Unknown';
+       if (TempList.Count>1) then ProductBrand := TempList.Strings[1];
+       if (TempList.Count>2) then ProductModel := TempList.Strings[2];
+       TypesBox.Items.Add(ProductCode);
+     end;
+   end;
   if TypesBox.Items.Count=1 then
   begin
     TypesBox.ItemIndex:=0;
@@ -710,24 +787,27 @@ begin
 
   for i:=Low(MachineSet) to High(MachineSet) do
   begin
-     // Create Machine datasets
-    MachineSet[i].RunData:=TList<TMachineData>.Create();
-    MachineSet[i].DUT:=TUSBPDDevice.Create;
-    MachineSet[i].Project:=Project_edit.Text;
-    MachineSet[i].Runnumber:=Runnumber_edit.Text;
+     // Create and Init Machine datasets
+    PCurrentMachineSet:=@MachineSet[i];
+    PCurrentMachineSet^.RunData:=TList<TMachineData>.Create();
+    PCurrentMachineSet^.DUT:=TUSBPDDevice.Create;
+    PCurrentMachineSet^.DUT.Cleanup;
+    PCurrentMachineSet^.Project:=Project_edit.Text;
+    PCurrentMachineSet^.Runnumber:=Runnumber_edit.Text;
   end;
 
   for i:=Low(MachineBox) to High(MachineBox) do
   begin
     // Create overview frames
     MachineBox[i]:=TFrameSimple.Create(tsOverview1);
-    MachineBox[i].Number:=i;
-    //MachineBox[i].Name:='NewFrame'+InttoStr(i);
-    MachineBox[i].Parent:=tsOverview1;
-    //MachineBox[i].DoubleBuffered:=True;
-    //MachineBox[i].Align:=alClient;
-    MachineBox[i].Enable:=false;
-    MachineBox[i].SetClick(GraphBaseClick);
+    PCurrentMachineBox:=@MachineBox[i];
+    PCurrentMachineBox^.Number:=i;
+    //PCurrentMachineBox^.Name:='NewFrame'+InttoStr(i);
+    PCurrentMachineBox^.Parent:=tsOverview1;
+    //PCurrentMachineBox^.DoubleBuffered:=True;
+    //PCurrentMachineBox^.Align:=alClient;
+    PCurrentMachineBox^.Enable:=false;
+    PCurrentMachineBox^.SetClick(GraphBaseClick);
   end;
 
   // Create HID manager
@@ -739,8 +819,8 @@ begin
   // Done in startup
   //DD.Enabled:=True;
 
-  PCurrentMachineSet:=@MachineSet;
-  PCurrentMachineBox:=@MachineBox;
+  PCurrentMachineSet:=@MachineSet[Low(MachineSet)];
+  PCurrentMachineBox:=@MachineBox[Low(MachineBox)];
 
   PageControl1.TabIndex:=2;
 
@@ -873,7 +953,7 @@ begin
         else
           s:=InttoStr(PMS^.MachineNumber-1);
       end;
-      1: s:=PMS^.Product;
+      1: s:=PMS^.ProductCode + ': '+PMS^.ProductBrand + ' - '+PMS^.ProductModel;
       4: s:=FloatToStrF(PMS^.LatestMeasurementData.Voltage,ffFixed, 2, 1);
       5: s:=FloatToStrF(PMS^.LatestMeasurementData.Current,ffFixed, 1, 2);
       6: s:=FloatToStrF(PMS^.LatestMeasurementData.Power,ffFixed, 4, 1);
@@ -1399,8 +1479,8 @@ begin
           Enable:=true;
           runtext:=PCurrentMachineSet^.Runname+' '+PCurrentMachineSet^.Runnumber;
           if Length(runtext)>1
-             then Title:=PCurrentMachineSet^.Product+' '+runtext
-             else Title:=PCurrentMachineSet^.Product;
+             then Title:=PCurrentMachineSet^.ProductCode+' '+runtext
+             else Title:=PCurrentMachineSet^.ProductCode;
         end;
 
         // Do MachineSet things
@@ -1436,7 +1516,7 @@ begin
           ReplaceImageFromResource(ImageList1,{Channel=Index=}PCurrentMachineSet^.MachineNumber-1,'RUNNING_05_32');
         end;
         ImageList1.EndUpdate;
-        TabControl1.Invalidate;
+        TabChannels.Invalidate;
 
         if (Sender=StartStopSpeedButton) then
         begin
@@ -1514,7 +1594,7 @@ begin
         ReplaceImageFromResource(ImageList1,{Channel=Index=}PCurrentMachineSet^.MachineNumber-1,'OK_02_32');
       end;
       ImageList1.EndUpdate;
-      TabControl1.Invalidate;
+      TabChannels.Invalidate;
 
       if (Sender=StartStopSpeedButton) then
       with PCurrentMachineSet^ do
@@ -1537,7 +1617,9 @@ begin
                   Writeln(F, 'Overview of data collected on '+DateToStr(Now));
                   Writeln(F);
                   Write(F,'Project'+LocalFormatSettings.ListSeparator);
-                  Write(F,'Product'+LocalFormatSettings.ListSeparator);
+                  Write(F,'ProductCode'+LocalFormatSettings.ListSeparator);
+                  Write(F,'ProductBrand'+LocalFormatSettings.ListSeparator);
+                  Write(F,'ProductModel'+LocalFormatSettings.ListSeparator);
                   Write(F,'Run'+LocalFormatSettings.ListSeparator);
                   Write(F,'Location'+LocalFormatSettings.ListSeparator);
                   Write(F,'Filename'+LocalFormatSettings.ListSeparator);
@@ -1551,7 +1633,9 @@ begin
               if IOResult=0 then
               begin
                 Write(F,Project+LocalFormatSettings.ListSeparator);
-                Write(F,Product+LocalFormatSettings.ListSeparator);
+                Write(F,ProductCode+LocalFormatSettings.ListSeparator);
+                Write(F,ProductBrand+LocalFormatSettings.ListSeparator);
+                Write(F,ProductModel+LocalFormatSettings.ListSeparator);
                 Write(F,Runname+'_'+Runnumber+LocalFormatSettings.ListSeparator);
                 Write(F,InttoStr(PCurrentMachineSet^.MachineNumber)+LocalFormatSettings.ListSeparator);
                 Write(F,ExtractFileName(Filename)+LocalFormatSettings.ListSeparator);
@@ -1682,7 +1766,7 @@ begin
   Runnumber_edit.Text:=SamplesBox.Text;
 end;
 
-procedure TPowerbankMainForm.TabControl1Change(Sender: TObject);
+procedure TPowerbankMainForm.TabChannelsChange(Sender: TObject);
 var
   z:integer;
   TC:TTabControl;
@@ -1690,15 +1774,15 @@ var
 begin
   TC:=TTabControl(Sender);
 
+  // We count from 1 not from 0 !!
   LocalVisibleMachine:=TC.TabIndex+1;
 
   if (LocalVisibleMachine <> 0) then
   begin
     if (LocalVisibleMachine<>PCurrentMachineSet^.MachineNumber) then
     begin
-      // Point global dataset pointer towards the correct dataset
-      PCurrentMachineSet:=@MachineSet[LocalVisibleMachine];
       PCurrentMachineBox:=@MachineBox[LocalVisibleMachine];
+      PCurrentMachineSet:=@MachineSet[LocalVisibleMachine];
 
       SetControls(Sender);
 
@@ -1739,7 +1823,9 @@ begin
 
       FilenameEdit.Text:=ExtractFileName(PCurrentMachineSet^.Filename);
       Project_edit.Text:=PCurrentMachineSet^.Project;
-      Product_edit.Text:=PCurrentMachineSet^.Product;
+      Product_edit.Text:=PCurrentMachineSet^.ProductCode;
+      Brand_edit.Text:=PCurrentMachineSet^.ProductBrand;
+      Model_edit.Text:=PCurrentMachineSet^.ProductModel;
       Runname_edit.Text:=PCurrentMachineSet^.Runname;
       Runnumber_edit.Text:=PCurrentMachineSet^.Runnumber;
       MachineInfoMemo.Lines.CommaText:=PCurrentMachineSet^.Info;
@@ -1757,7 +1843,7 @@ begin
   end;
 end;
 
-procedure TPowerbankMainForm.TabControl1Changing(Sender: TObject;
+procedure TPowerbankMainForm.TabChannelsChanging(Sender: TObject;
   var AllowChange: Boolean);
 begin
   SaveMachineData;
@@ -1888,18 +1974,42 @@ end;
 
 procedure TPowerbankMainForm.TypesBoxDblClick(Sender: TObject);
 begin
-  Product_edit.Text:=TypesBox.Text;
+  //Product_edit.Text:=TypesBox.Text;
 end;
 
 procedure TPowerbankMainForm.TypesBoxSelect(Sender: TObject);
 var
-  PC,PB,PS:string;
+ i:integer;
+ LMP: TMachinePreset;
 begin
-  Product_edit.Text:=TypesBox.Text;
-  PC:=ExtractWord(1,Product_edit.Text,[' ']);
-  PB:=ExtractWord(2,Product_edit.Text,[' ']);
-  PS:=ExtractWord(3,Product_edit.Text,[' ']);
-  DD.SetProductInfo(PCurrentMachineSet^.MachineNumber,PC,PB,PS);
+  // We have selected a powerbank !!
+  i:=TComboBox(Sender).ItemIndex;
+  if i<>-1 then
+  begin
+    LMP := MachinePresets[i];
+    Product_edit.Text:=LMP.ProductCode;
+    Brand_edit.Text:=LMP.ProductBrand;
+    Model_edit.Text:=LMP.ProductModel;
+    PCurrentMachineSet^.ProductCode:=LMP.ProductCode;
+    PCurrentMachineSet^.ProductBrand:=LMP.ProductBrand;
+    PCurrentMachineSet^.ProductModel:=LMP.ProductModel;
+    DD.SetProductInfo(PCurrentMachineSet^.MachineNumber,PCurrentMachineSet^.ProductCode,PCurrentMachineSet^.ProductBrand,PCurrentMachineSet^.ProductModel);
+  end
+  else
+  begin
+    Product_edit.Text:='';
+    Brand_edit.Text:='';
+    Model_edit.Text:='';
+  end;
+end;
+
+procedure TPowerbankMainForm.TypesBoxChange(Sender: TObject);
+begin
+  // We have selected a powerbank !!
+  //Product_edit.Text:=PCurrentMachineSet^.ProductCode;
+  //Brand_edit.Text:=PCurrentMachineSet^.ProductBrand;
+  //Model_edit.Text:=PCurrentMachineSet^.ProductModel;
+  //DD.SetProductInfo(PCurrentMachineSet^.MachineNumber,PCurrentMachineSet^.ProductCode,PCurrentMachineSet^.ProductBrand,PCurrentMachineSet^.ProductModel);
 end;
 
 procedure TPowerbankMainForm.UpdateTimerTimer(Sender: TObject);
@@ -2065,16 +2175,16 @@ begin
        then Append(F)
        else
        begin
-         PC:=ExtractWord(1,LocalPMS^.Product,[' ']);
-         PB:=ExtractWord(2,LocalPMS^.Product,[' ']);
-         PS:=ExtractWord(3,LocalPMS^.Product,[' ']);
+         PC:=LocalPMS^.ProductCode;
+         PB:=LocalPMS^.ProductBrand;
+         PS:=LocalPMS^.ProductModel;
 
          Rewrite(F);
          Write(F, #$EF#$BB#$BF);
          writeln(F, 'Code: ',PC);
          writeln(F, 'Brand: ',PB);
          writeln(F, 'Model: ',PS);
-         writeln(F, 'Product: ',LocalPMS^.Product);
+         writeln(F, 'Product: ',LocalPMS^.ProductCode);
          writeln(F, 'Sample: ',SamplesBox.Text);
          writeln(F, 'Test: ',LocalPMS^.ActiveTestType.Name);
          writeln(F, 'Discharge current: ',LocalPMS^.ActiveTestType.Current,' mA');
@@ -2455,8 +2565,8 @@ begin
     end;
     ImageList1.EndUpdate;
 
-    TabControl1.Repaint;
-    ProcessControlMessages(TabControl1);
+    TabChannels.Repaint;
+    ProcessControlMessages(TabChannels);
 
     USBDebugLog.Lines.Append(Info);
     Info:=DD.Errors;
@@ -2503,7 +2613,7 @@ begin
     if (Sender is TComponent) then MachineAsked:=(Sender as TComponent).Tag;
     if MachineAsked>0 then
     begin
-      TabControl1.TabIndex:=(MachineAsked-1);
+      TabChannels.TabIndex:=(MachineAsked-1);
       PageControl1.TabIndex:=2;
     end;
   except
@@ -2518,7 +2628,9 @@ begin
     if (NOT PCurrentMachineSet^.Active) then with PCurrentMachineSet^ do
     begin
       Project:=Project_edit.Text;
-      Product:=Product_edit.Text;
+      ProductCode:=Product_edit.Text;
+      ProductBrand:=Brand_edit.Text;
+      ProductModel:=Model_edit.Text;
       Runname:=Runname_edit.Text;
       Runnumber:=Runnumber_edit.Text;
       Info:=MachineInfoMemo.Lines.CommaText;
@@ -2530,7 +2642,8 @@ end;
 procedure TPowerbankMainForm.SetControls(Sender: TObject);
 var
   MachineIdle:boolean;
-begin
+  LMP: TMachinePreset;
+ begin
   if PCurrentMachineSet^.Active then
   begin
     if (Sender<>StartStopSpeedButton) then
@@ -2583,6 +2696,8 @@ begin
   //FilenameEdit.Enabled:=MachineIdle;
   Project_edit.Enabled:=MachineIdle;
   Product_edit.Enabled:=MachineIdle;
+  Brand_edit.Enabled:=MachineIdle;
+  Model_edit.Enabled:=MachineIdle;
   Runname_edit.Enabled:=MachineIdle;
   Runnumber_edit.Enabled:=MachineIdle;
   MachineInfoMemo.Enabled:=MachineIdle;
@@ -2602,6 +2717,24 @@ begin
   Button2.Enabled:=MachineIdle;
   SourcePDODrawGrid.Enabled:=MachineIdle;
   SourceEPRPDODrawGrid.Enabled:=MachineIdle;
+
+
+  MachineIdle:=false;
+  for LMP in MachinePresets do
+  begin
+    if (LMP.ProductCode = PCurrentMachineSet^.ProductCode) then
+    begin
+      TypesBox.ItemIndex:=TypesBox.Items.IndexOf(LMP.ProductCode);
+      MachineIdle:=true;
+      break;
+    end;
+  end;
+  if (NOT MachineIdle) then
+  begin
+    TypesBox.ItemIndex:=-1;
+    TypesBox.Text:='Select battery type';
+  end;
+
 end;
 
 end.
